@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>病人說「頭暈」，先問哪一種暈還是先問暈多久？從時間軌跡、2×2 矩陣到中樞警訊的頭暈鑑別｜日和聯合診所</title>
+  <meta name="description" content="頭暈鑑別的臨床整理：病人對「哪一種暈」的描述不可靠，發作時間與誘發條件才是分流主軸。整理三種前庭疾病的時間軌跡、急性眩暈時間×聽力矩陣與各格需排除的中樞診斷、HINTS 與早期 MRI 的限制、前庭性偏頭痛的偽裝，以及高齡失衡的減藥與防跌。">
+  <meta property="og:title" content="病人說「頭暈」，先問哪一種暈還是先問暈多久？從時間軌跡、2×2 矩陣到中樞警訊的頭暈鑑別｜日和聯合診所">
+  <meta property="og:description" content="頭暈鑑別的臨床整理：病人對「哪一種暈」的描述不可靠，發作時間與誘發條件才是分流主軸。整理三種前庭疾病的時間軌跡、急性眩暈時間×聽力矩陣與各格需排除的中樞診斷、HINTS 與早期 MRI 的限制、前庭性偏頭痛的偽裝，以及高齡失衡的減藥與防跌。">
+  <meta property="og:type" content="article">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --sage: #7a8c5c;
+      --sage-dark: #5a6e38;
+      --gold: #c8a830;
+      --olive: #2e3318;
+      --cream: #faf8f0;
+      --text: #2d3748;
+      --muted: #718096;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: white;
+      line-height: 1.8;
+    }
+
+    nav {
+      position: sticky; top: 0; background: white;
+      border-bottom: 1px solid #e2e8f0; z-index: 100;
+      padding: 0 24px; display: flex; align-items: center;
+      justify-content: space-between; height: 56px;
+    }
+    .nav-logo { font-size: 16px; font-weight: 700; color: #5a6e38; }
+    .nav-links { display: flex; gap: 24px; }
+    .nav-links a { font-size: 14px; color: var(--muted); text-decoration: none; }
+    .nav-links a:hover { color: var(--sage-dark); }
+    .nav-links a.active { color: var(--sage-dark); font-weight: 700; }
+    .nav-right { display: flex; align-items: center; gap: 20px; }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+      color: var(--text);
+      padding: 4px;
+    }
+
+    .nav-mobile-panel {
+      display: none;
+      flex-direction: column;
+      gap: 2px;
+      position: absolute;
+      top: 56px;
+      left: 0;
+      right: 0;
+      background: white;
+      border-bottom: 1px solid #e2e8f0;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      padding: 16px 24px 20px;
+      z-index: 99;
+    }
+    .nav-mobile-panel.open { display: flex; }
+    .nav-mobile-panel a {
+      font-size: 15px;
+      color: var(--text);
+      text-decoration: none;
+      padding: 10px 4px;
+      border-bottom: 1px solid #f0f4f8;
+    }
+    .nav-mobile-panel a:last-child { border-bottom: none; }
+    .nav-mobile-panel a.active { color: var(--sage-dark); font-weight: 700; }
+
+    @media (max-width: 700px) {
+      .nav-links { display: none; }
+      .nav-toggle { display: block; }
+    }
+
+    .article-header {
+      background: var(--cream);
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+    .article-tag {
+      display: inline-block;
+      background: rgba(122,140,92,0.15);
+      color: var(--sage-dark);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 12px;
+      letter-spacing: 1px;
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+    .article-header h1 {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--olive);
+      line-height: 1.5;
+      margin-bottom: 14px;
+    }
+    .article-meta {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .article-meta strong { color: var(--sage-dark); }
+
+    .container { max-width: 680px; margin: 0 auto; padding: 32px 20px 60px; }
+
+    /* 內容目錄 */
+    .toc-box {
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin-bottom: 28px;
+    }
+    .toc-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--olive);
+      margin-bottom: 10px;
+    }
+    .toc-list { list-style: none; }
+    .toc-list li { counter-increment: toc-counter; margin-bottom: 6px; font-size: 14px; }
+    .toc-list { counter-reset: toc-counter; }
+    .toc-list li a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .toc-list li a:hover { color: var(--sage-dark); }
+    .toc-list li a::before {
+      content: counter(toc-counter) "　";
+      color: var(--sage-dark);
+      font-weight: 700;
+    }
+
+    /* TL;DR / 直接答案區塊 — GEO關鍵：前200字內給具體結論 */
+    .tldr-box {
+      background: rgba(200,168,48,0.08);
+      border-left: 3px solid var(--gold);
+      border-radius: 4px;
+      padding: 18px 20px;
+      margin-bottom: 32px;
+      font-size: 15px;
+      color: var(--text);
+    }
+    .tldr-box ul { margin: 10px 0 10px 20px; }
+    .tldr-box li { margin-bottom: 4px; }
+    .article-body h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--olive);
+      margin: 36px 0 14px;
+      padding-top: 4px;
+      border-top: 2px solid #f0f0e8;
+      padding-top: 20px;
+    }
+    .article-body h2:first-child { border-top: none; padding-top: 0; margin-top: 0; }
+    .article-body p {
+      font-size: 15px;
+      color: var(--text);
+      margin-bottom: 14px;
+    }
+
+    /* H2下方的重點提醒色塊 */
+    .highlight-box {
+      background: rgba(122,140,92,0.08);
+      border-left: 3px solid var(--sage-dark);
+      border-radius: 4px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+    .highlight-box .highlight-icon { font-size: 15px; line-height: 1.6; }
+    .highlight-box .highlight-text {
+      font-size: 14px;
+      color: var(--sage-dark);
+      font-weight: 600;
+      line-height: 1.6;
+    }
+
+    /* 圖表／標註圖片容器（Stage 2 選用）— 兩種並列元件，用哪種見下方HTML範例註解 */
+    .chart-box {
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 16px 12px 12px;
+      margin-bottom: 18px;
+      overflow-x: auto;
+    }
+    .chart-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--olive);
+      margin-bottom: 8px;
+      padding: 0 6px;
+    }
+    .chart-box svg { display: block; min-width: 520px; width: 100%; height: auto; }
+    .chart-note {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 6px;
+      padding: 0 6px;
+    }
+    /* 方案A：真實/AI生成照片＋SVG標籤疊加，用在.chart-box內，viewBox比照圖片再加左側標籤欄寬度 */
+    .annotated-img svg { min-width: 560px; }
+
+    /* 資料表格元件（2026-09-16 新增）— 比較表／判斷表通用 */
+    .data-table-box { margin-bottom: 20px; }
+    .data-table-cap {
+      background: var(--cream);
+      border: 1px solid #e2e8f0;
+      border-bottom: none;
+      border-radius: 8px 8px 0 0;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--olive);
+      text-align: center;
+    }
+    .data-table-wrap { overflow-x: auto; border-radius: 0 0 8px 8px; }
+    .data-table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
+    .data-table thead th {
+      background: var(--sage-dark);
+      color: #fff;
+      font-weight: 700;
+      text-align: left;
+      padding: 11px 13px;
+      font-size: 13.5px;
+    }
+    .data-table th.rowhead, .data-table td.rowhead {
+      font-weight: 700;
+      color: var(--olive);
+      background: rgba(122,140,92,0.07);
+      white-space: nowrap;
+    }
+    .data-table td {
+      padding: 11px 13px;
+      border-bottom: 1px solid #e8eadf;
+      color: var(--text);
+      vertical-align: top;
+      line-height: 1.7;
+    }
+    .data-table tbody tr:nth-child(even) td { background: rgba(122,140,92,0.035); }
+    .data-table tbody tr:last-child td { border-bottom: none; }
+    /* 需要特別強調的那一列（一張表最多用一次）
+       只用底色區分，不加任何額外框線——框線不一致會干擾閱讀 */
+    .data-table tr.row-emphasis td {
+      background: rgba(200,168,48,0.13) !important;
+    }
+    .data-table-note { font-size: 11px; color: var(--muted); margin-top: 6px; padding: 0 2px; }
+
+    /* 參考文獻清單（2026-09-16 改版）— 編號、可點標題、DOI 獨立一行 */
+    .ref-list { margin: 8px 0 0 0; padding-left: 20px; }
+    .ref-list li { margin-bottom: 12px; line-height: 1.75; }
+    .ref-list a { color: var(--sage-dark); }
+    .ref-doi { display: block; font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+    /* FAQ 區塊 — Q&A格式利於AI引擎抓取 */
+    .faq-section {
+      margin-top: 40px;
+      padding-top: 28px;
+      border-top: 2px solid #f0f0e8;
+    }
+    .faq-section h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--olive);
+      margin-bottom: 18px;
+    }
+    .faq-item { margin-bottom: 18px; }
+    .faq-q {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--sage-dark);
+      margin-bottom: 6px;
+    }
+    .faq-a {
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    /* 結論區塊 — 跟內文H2段落明顯區隔，四邊框+底色，文字簡潔 */
+    .conclusion-box {
+      background: rgba(200,168,48,0.08);
+      border: 1px solid var(--gold);
+      border-radius: 8px;
+      padding: 24px 24px 22px;
+      margin-top: 40px;
+    }
+    .conclusion-box h2 {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--olive);
+      margin-bottom: 14px;
+      border-top: none;
+      padding-top: 0;
+    }
+    .conclusion-box ul { margin: 0 0 14px 20px; }
+    .conclusion-box li {
+      font-size: 15px;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .conclusion-cta {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--sage-dark);
+    }
+
+    /* 出處/文獻來源 */
+    .sources {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid #f0f0e8;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .sources-label { font-weight: 700; color: var(--sage-dark); margin-bottom: 6px; }
+
+    footer {
+      background: #1a365d;
+      color: rgba(255,255,255,0.6);
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+    footer strong { color: white; }
+
+    /* 導覽列手機版（因加入「衛教」為 6 項） */
+    @media (max-width:640px){
+      nav { padding: 0 14px; }
+      .nav-logo { font-size: 14px; }
+      .nav-links { gap: 12px; }
+      .nav-links a { font-size: 12.5px; }
+    }
+
+    /* 延伸閱讀（條列式） */
+    .related-box { margin-top: 36px; padding-top: 22px; border-top: 2px solid #f0f0e8; }
+    .related-box h3 { font-size: 18px; font-weight: 800; color: var(--olive); margin-bottom: 12px; }
+    .related-list { margin: 0; padding-left: 20px; }
+    .related-list li { font-size: 15px; line-height: 1.75; margin-bottom: 10px; }
+    .related-list a { color: var(--sage-dark); text-decoration: none; font-weight: 600; }
+    .related-list a:hover { text-decoration: underline; }
+
+    /* 文末作者欄 */
+    .author-box { display:flex; gap:22px; align-items:center; background:var(--cream); border-left:3px solid var(--gold); border-radius:10px; padding:22px 24px; margin-top:36px; }
+    .author-photo { width:168px; height:168px; border-radius:10px; object-fit:cover; flex-shrink:0; }
+    .author-label { font-size:12px; font-weight:700; color:var(--gold); letter-spacing:1.5px; margin-bottom:5px; }
+    .author-name { font-size:21px; font-weight:800; color:var(--olive); margin-bottom:8px; }
+    .author-role { font-size:14px; color:var(--text); line-height:1.8; margin-bottom:10px; }
+    .author-link { font-size:14px; font-weight:700; color:var(--sage-dark); text-decoration:none; }
+    .author-link:hover { text-decoration:underline; }
+    @media (max-width:560px){
+      .author-box{ flex-direction:column; align-items:center; text-align:center; gap:16px; }
+      .author-photo{ width:210px; height:210px; }
+    }
+
+    /* 四欄頁尾 */
+    footer { background:#1a365d; color:rgba(255,255,255,0.62); padding:44px 24px 24px; font-size:13px; line-height:1.9; text-align:left; }
+    .foot-grid { max-width:900px; margin:0 auto; display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:30px; }
+    .foot-brand { font-size:17px; font-weight:800; color:#fff; margin-bottom:10px; }
+    .foot-rule { width:40px; height:2px; background:#c8a830; border-radius:2px; margin-bottom:14px; }
+    .foot-col h4 { font-size:13px; font-weight:700; color:#c8a830; margin-bottom:12px; letter-spacing:.5px; }
+    .foot-col a { display:block; color:rgba(255,255,255,0.68); text-decoration:none; margin-bottom:8px; }
+    .foot-col a:hover { color:#fff; }
+    .foot-bottom { max-width:900px; margin:30px auto 0; padding-top:18px; border-top:1px solid rgba(255,255,255,0.14); font-size:12px; color:rgba(255,255,255,0.45); line-height:1.8; }
+    @media (max-width:760px){ .foot-grid{ grid-template-columns:1fr 1fr; gap:24px; } }
+    @media (max-width:440px){ .foot-grid{ grid-template-columns:1fr; } }
+
+    /* ── 右側固定社群列（2026-09-16）── */
+    .social-rail { position:fixed; right:16px; top:50%; transform:translateY(-50%); display:flex; flex-direction:column; gap:10px; z-index:200; }
+    .sr-btn { width:48px; height:48px; border-radius:50%; display:flex; align-items:center; justify-content:center; box-shadow:0 2px 8px rgba(0,0,0,.12); transition:transform .15s, box-shadow .15s, opacity .18s; border:none; padding:0; cursor:pointer; text-decoration:none; opacity:.5; }
+    .sr-btn:hover { transform:translateY(-2px); box-shadow:0 5px 16px rgba(0,0,0,.26); opacity:1; }
+    .sr-btn svg { width:26px; height:26px; display:block; }
+    .sr-line { background:#06C755; }
+    .sr-fb   { background:#1877F2; }
+    .sr-ig   { background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF,#515BD4); }
+    .sr-top  { background:rgba(46,51,24,.78); opacity:0; pointer-events:none; transition:opacity .25s; }
+    .sr-top.show { opacity:.5; }
+    .sr-top.show { pointer-events:auto; }
+    @media (max-width:760px){
+      .social-rail { right:10px; top:auto; bottom:16px; transform:none; gap:8px; }
+      .sr-btn { width:40px; height:40px; box-shadow:0 2px 8px rgba(0,0,0,.22); }
+      .sr-btn svg { width:21px; height:21px; }
+    }
+    /* 內文列點縮排與表格次要小字（2026-11-13 補入範本） */
+    .article-body ul { margin: 6px 0 16px 22px; }
+    .article-body li { margin-bottom: 6px; line-height: 1.8; }
+    .data-table-note { margin-bottom: 18px; }
+    .data-table .sub { display: block; font-size: 12px; color: var(--muted); margin-top: 3px; line-height: 1.5; }
+  </style>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QVDC8S9N38"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QVDC8S9N38');
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">日和聯合診所</div>
+  <div class="nav-right">
+    <div class="nav-links">
+      <a href="../clinic-website/index.html#doctors">醫師</a>
+      <a href="../clinic-website/index.html#services">服務</a>
+      <a href="../clinic-website/index.html#hours">時間</a>
+      <a href="../clinic-website/index.html#contact">聯絡</a>
+      <a href="../education.html">衛教</a>
+      <a href="../medical-notes.html" class="active">筆記</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="開啟選單">☰</button>
+  </div>
+</nav>
+
+<div class="nav-mobile-panel" id="navMobilePanel">
+  <a href="../clinic-website/index.html#doctors">醫師</a>
+  <a href="../clinic-website/index.html#services">服務</a>
+  <a href="../clinic-website/index.html#hours">時間</a>
+  <a href="../clinic-website/index.html#contact">聯絡</a>
+  <a href="../education.html">衛教</a>
+  <a href="../medical-notes.html" class="active">筆記</a>
+</div>
+
+<div class="article-header">
+  <div class="article-tag">耳科</div>
+  <h1>病人說「頭暈」，先問哪一種暈還是先問暈多久？從時間軌跡、2×2 矩陣到中樞警訊的頭暈鑑別</h1>
+  <div class="article-meta">詹士奇醫師撰文 · <strong>2026-11-13 最後更新</strong></div>
+</div>
+
+<div class="container">
+
+  <div class="toc-box">
+    <div class="toc-header"><span>📑</span><span>內容目錄</span></div>
+    <ol class="toc-list">
+      <li><a href="#sec-1">病人說「頭暈」，該先問哪一種暈，還是先問暈多久？四種頭暈分類的價值與限制</a></li>
+      <li><a href="#sec-2">時間軌跡比描述更可靠：三種前庭疾病的病程曲線與急性眩暈 2×2 矩陣</a></li>
+      <li><a href="#sec-3">單側線索與中樞警訊：哪些眩暈不能等 MRI 才排除中風</a></li>
+      <li><a href="#sec-4">前庭性偏頭痛：沒有頭痛也可能是偏頭痛，以及它如何偽裝成鼻竇炎與梅尼爾氏症</a></li>
+      <li><a href="#sec-5">老年進行性失衡：藥物清創、眼鏡、前庭復健與跨科轉診</a></li>
+      <li><a href="#sec-concl">結論：病人說頭暈，第一個問題該問什麼？</a></li>
+      <li><a href="#sec-faq">常見問題</a></li>
+    </ol>
+  </div>
+
+  <div class="tldr-box">
+    <ul>
+      <li>病人對「暈的感覺」描述並不穩定，急診研究中超過一半的人幾分鐘後重問就換了說法；發作時間與誘發條件則一致可靠，分流應以後者為主軸。</li>
+      <li>急性眩暈依「發作性或持續性」與「有無聽損」可快速歸類周邊診斷，但每一格都有一個必須先排除的中樞診斷。</li>
+      <li>造成嚴重眩暈的小型後循環中風，只有約四分之一合併局部神經徵象，發作 48 小時內的 MRI 也可能正常。</li>
+      <li>高齡進行性失衡多是多重感官退化加上鎮靜藥物，處置先從減藥開始。</li>
+    </ul>
+  </div>
+
+  <div class="article-body">
+
+    <p>頭暈是門診最常見、也最容易被一句「耳朵的問題」帶過的主訴，而真正的風險，常藏在看起來最像前庭神經炎的那一群病人裡。</p>
+
+    <h2 id="sec-1">病人說「頭暈」，該先問哪一種暈，還是先問暈多久？四種頭暈分類的價值與限制</h2>
+    <p>1972 年 Drachman 與 Hart 把頭暈分成四類，至今仍是多數教科書的起點：</p>
+    <ul>
+      <li><strong>真性眩暈（vertigo）</strong>：運動錯覺，包括旋轉、傾斜，或像站在晃動的船甲板上。</li>
+      <li><strong>暈厥前期（presyncope）</strong>：快昏倒、眼前發黑，本質是腦灌流不足。</li>
+      <li><strong>不平衡（disequilibrium）</strong>：站立或行走時不穩，沒有運動錯覺。</li>
+      <li><strong>非特異性頭暈（lightheadedness）</strong>：漂浮、腦袋空空、與現實脫節。</li>
+    </ul>
+    <p>這套分類拿來當問診語言仍然好用。問題出在把它當成分流的依據。</p>
+    <p>我在門診常遇到同一位病人，一開始說「天旋地轉」，多問兩句又改口「其實是頭重重的、快要昏倒」。</p>
+    <p>Newman-Toker 在 2007 年把這件事量化：872 位急診頭暈病人從清單選出描述詞，約六分鐘後再問一次，有 52% 選了不同答案。</p>
+    <p>同一批病人對「暈多久」與「什麼動作會引發」的回答，卻清楚而一致。</p>
+    <div class="highlight-box"><span class="highlight-icon">💡</span><span class="highlight-text">描述詞會變，時間與誘發條件不太會變。分流主軸應該放在後者，這正是 TiTrATE（Timing, Triggers, And Targeted Examination）框架的出發點。</span></div>
+    <p>四類之中，仍有兩條分流線索值得保留。</p>
+    <p><strong>暈厥前期，尤其合併意識喪失</strong>，指向心血管與全身因素：姿勢性低血壓、心律不整、脫水、貧血。</p>
+    <p>周邊前庭疾病本身很少造成意識喪失；梅尼爾氏症的 Tumarkin 耳石危象會突然跌倒，但病人意識清楚。</p>
+    <p><strong>只有站立行走時不穩</strong>，坐著與開車都沒事，比較指向下肢周邊神經病變、腰椎狹窄、小腦失調或帕金森氏症。若是轉頭、躺下、彎腰都會不穩，內耳前庭才回到鑑別名單前段。</p>
+    <p>舊分類裡的「心因性頭暈」，現在多以持續性姿勢知覺性頭暈（PPPD）理解。</p>
+    <p>Bárány 學會 2017 年的定義是持續三個月以上、站立移動或複雜視覺環境時加重，常在一次急性前庭事件後出現。它是功能性前庭疾病，不是病人想太多。</p>
+    <p>它的核心是對姿勢與動作的過度警覺。處置方向是處理焦慮，再用前庭復健漸進去敏感化；系統性回顧顯示，前庭復健、SSRI 與認知行為治療單獨或合併使用，都能降低失能分數。</p>
+
+    <h2 id="sec-2">時間軌跡比描述更可靠：三種前庭疾病的病程曲線與急性眩暈 2×2 矩陣</h2>
+    <p>把平衡與聽力功能畫成時間曲線，三個常見周邊前庭疾病的形狀幾乎不重疊。</p>
+
+    <div class="chart-box">
+      <div class="chart-title">圖一．三種周邊前庭疾病的時間軌跡</div>
+      <svg viewBox="0 0 900 330" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif">
+        <text x="165" y="34" font-size="17" font-weight="800" fill="#2e3318" text-anchor="middle">前庭神經炎／迷路炎</text>
+        <text x="455" y="34" font-size="17" font-weight="800" fill="#2e3318" text-anchor="middle">梅尼爾氏症</text>
+        <text x="745" y="34" font-size="17" font-weight="800" fill="#2e3318" text-anchor="middle">BPPV</text>
+        <g stroke="#b8b8a8" stroke-width="1.2" stroke-dasharray="4 4">
+          <line x1="40" y1="80" x2="290" y2="80"/>
+          <line x1="330" y1="80" x2="580" y2="80"/>
+          <line x1="620" y1="80" x2="870" y2="80"/>
+        </g>
+        <text x="44" y="72" font-size="12" fill="#8a8a78">正常</text>
+        <text x="334" y="72" font-size="12" fill="#8a8a78">正常</text>
+        <text x="624" y="72" font-size="12" fill="#8a8a78">正常</text>
+        <g stroke="#8a8a78" stroke-width="1.4" fill="none">
+          <path d="M40 250 H290 M284 245 L290 250 L284 255"/>
+          <path d="M330 250 H580 M574 245 L580 250 L574 255"/>
+          <path d="M620 250 H870 M864 245 L870 250 L864 255"/>
+        </g>
+        <text x="290" y="270" font-size="12" fill="#8a8a78" text-anchor="end">時間（天→週）</text>
+        <text x="580" y="270" font-size="12" fill="#8a8a78" text-anchor="end">時間（月→年）</text>
+        <text x="870" y="270" font-size="12" fill="#8a8a78" text-anchor="end">時間（日常數次）</text>
+        <path d="M40 80 L82 80 L86 236 C112 236 132 152 172 116 C210 94 250 87 290 84" fill="none" stroke="#5a6e38" stroke-width="3" stroke-linejoin="round"/>
+        <line x1="330" y1="80" x2="580" y2="152" stroke="#c8a830" stroke-width="2" stroke-dasharray="7 5"/>
+        <text x="578" y="108" font-size="12" font-weight="700" fill="#a08420" text-anchor="end">基準線逐步下沉</text>
+        <path d="M330 80 L366 80 L369 226 L386 96 L446 106 L449 230 L466 120 L526 132 L529 234 L546 146 L580 152" fill="none" stroke="#5a6e38" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M620 80 L662 80 L664 196 L667 80 L732 80 L734 186 L737 80 L792 80 L794 202 L797 80 L870 80" fill="none" stroke="#5a6e38" stroke-width="3" stroke-linejoin="round"/>
+        <text x="165" y="296" font-size="14" fill="#2d3748" text-anchor="middle">單次劇烈發作</text>
+        <text x="165" y="316" font-size="14" fill="#2d3748" text-anchor="middle">之後靠中樞代償逐週恢復</text>
+        <text x="455" y="296" font-size="14" fill="#2d3748" text-anchor="middle">反覆發作，每次 20 分鐘到 12 小時</text>
+        <text x="455" y="316" font-size="14" fill="#2d3748" text-anchor="middle">每次只部分恢復</text>
+        <text x="745" y="296" font-size="14" fill="#2d3748" text-anchor="middle">姿勢誘發，每次多在 1 分鐘內</text>
+        <text x="745" y="316" font-size="14" fill="#2d3748" text-anchor="middle">發作之間功能正常</text>
+      </svg>
+      <div class="chart-note">縱軸為平衡與聽力功能，越往下越差。三張圖的時間尺度不同，比較的是曲線形狀。梅尼爾氏症發作時間依 Bárány 學會 2015 年診斷標準。</div>
+    </div>
+
+    <p>第二個軸是聽力。發作型態加上有無聽損，組成一個門診不需儀器就能做的矩陣。</p>
+
+    <div class="data-table-wrap">
+    <table class="data-table">
+      <caption class="data-table-cap">表一　急性眩暈的時間與聽力分類，以及每一格要先排除的中樞診斷</caption>
+      <colgroup><col style="width:17%"><col style="width:13%"><col style="width:19%"><col style="width:23%"><col style="width:28%"></colgroup>
+      <thead><tr><th>發作型態</th><th>聽損</th><th>典型周邊診斷</th><th>時間特徵</th><th>必須先排除</th></tr></thead>
+      <tbody>
+        <tr><td class="rowhead">發作性，姿勢誘發</td><td>無</td><td>BPPV</td><td>每次多在 1 分鐘內，躺下、翻身、抬頭誘發</td><td>中樞性姿勢性眼振<span class="sub">眼振方向不符半規管、復位無效</span></td></tr>
+        <tr><td class="rowhead">發作性，自發</td><td>無</td><td>前庭性偏頭痛</td><td>每次 5 分鐘到 72 小時</td><td>後循環暫時性腦缺血<span class="sub">首次發作、高齡、血管危險因子</span></td></tr>
+        <tr><td class="rowhead">發作性，自發</td><td>有，波動性</td><td>梅尼爾氏症</td><td>每次 20 分鐘到 12 小時</td><td>前庭性偏頭痛<span class="sub">兩者症狀重疊，也可能共存</span></td></tr>
+        <tr class="row-emphasis"><td class="rowhead">持續性</td><td>無</td><td>前庭神經炎</td><td>持續數天，之後逐週改善</td><td>小腦或延腦梗塞<span class="sub">多為 PICA 供血區</span></td></tr>
+        <tr><td class="rowhead">持續性</td><td>有</td><td>迷路炎</td><td>持續數天，聽損可能不恢復</td><td>AICA 梗塞<span class="sub">迷路動脈多起自 AICA</span></td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="data-table-note">時間特徵依 Bárány 學會診斷標準：前庭性偏頭痛 2022 年版、梅尼爾氏症 2015 年版。強調列是臨床上最常把中風誤當成周邊疾病的一格。</div>
+
+    <div class="highlight-box"><span class="highlight-icon">💡</span><span class="highlight-text">這個矩陣是分類周邊前庭疾病的工具，不是排除中風的工具。右欄的中樞診斷，要靠床邊眼動檢查與病程觀察去排除。</span></div>
+    <p>急性矩陣之外，還有兩種軌跡值得記住：</p>
+    <ul>
+      <li><strong>逐漸惡化</strong>：高齡多系統退化，或聽神經瘤這類緩慢進展的病灶，不適用急性矩陣。</li>
+      <li><strong>時好時壞、沒有明確發作邊界</strong>：常見於 PPPD 與前庭性偏頭痛。</li>
+    </ul>
+    <p>軌跡偏離預期，本身就是線索。</p>
+    <p>前庭神經炎數週後仍沒有改善，或 BPPV 復位成功後仍長期頭暈，要想到三種可能：一開始就是中樞病灶、續發 BPPV，或合併偏頭痛。</p>
+    <p>Arshad 2023 年重新分析前瞻資料，發現偏頭痛與續發 BPPV 都和前庭神經炎的長期失能分數相關。這組分析每組僅二十餘人，屬於初步證據。</p>
+
+    <h2 id="sec-3">單側線索與中樞警訊：哪些眩暈不能等 MRI 才排除中風</h2>
+    <p>耳源性疾病多半是單側。單側線索越集中在同一邊，內耳定位越可信：</p>
+    <ul>
+      <li>走路固定往同一側偏斜或傾倒</li>
+      <li>只有往某一側躺下才誘發眩暈</li>
+      <li>同一耳同時出現聽力下降、耳鳴、耳脹滿感</li>
+      <li>同側耳痛或耳漏：中耳炎或膽脂瘤造成的迷路炎、迷路瘻管，要先看耳膜</li>
+    </ul>
+    <p>但單側不等於周邊。迷路動脈多數起自 AICA，AICA 梗塞可以只表現為單耳聽損加眩暈。</p>
+    <p>Kim 等人分析 54 例 AICA 梗塞，有 4 例一開始就是像迷路炎的單純聽損眩暈，當下的 MRI 包括 DWI 都正常，之後才出現腦幹與小腦徵象。</p>
+    <p>持續性眩暈、聽力正常的那一格更容易出事。</p>
+    <p>Saber Tehrani 2014 年的研究中，造成嚴重眩暈的小型中風只有 27% 合併局部神經徵象；發作 6 到 48 小時內的 MRI，對小型中風的敏感度只有 47%。</p>
+    <div class="highlight-box"><span class="highlight-icon">💡</span><span class="highlight-text">「沒有神經缺損」與「MRI 正常」都不能排除後循環中風。持續性眩暈的關鍵是床邊眼動檢查，影像排在後面。</span></div>
+    <p>床邊三步驟（HINTS）只適用於持續性、仍在發作、有自發性眼振的急性前庭症候群：</p>
+    <ul>
+      <li><strong>甩頭試驗（head impulse）</strong>：周邊病變會出現矯正性跳視；結果正常，在這個情境下反而是警訊。</li>
+      <li><strong>眼振方向</strong>：隨注視方向改變的眼振指向中樞。</li>
+      <li><strong>眼位偏斜試驗（test of skew）</strong>：出現垂直偏斜指向中樞。</li>
+    </ul>
+    <p>再加上新發聽損（HINTS-plus），可以補抓 AICA 梗塞。</p>
+    <p>GRACE-3 指引提醒，HINTS 需由受過訓練的人執行，也不適用於發作性或沒有眼振的病人。</p>
+    <p>出現以下任一項，不必等檢查結果，直接轉急診：</p>
+    <ul>
+      <li>突發劇烈頭痛或頸部疼痛</li>
+      <li>無法獨立坐穩或行走</li>
+      <li>複視、構音障礙、吞嚥困難、單側麻木或無力</li>
+      <li>有血管危險因子的持續性眩暈，而床邊檢查無法確定是周邊</li>
+    </ul>
+
+    <h2 id="sec-4">前庭性偏頭痛：沒有頭痛也可能是偏頭痛，以及它如何偽裝成鼻竇炎與梅尼爾氏症</h2>
+    <p>前庭性偏頭痛（VM）最常被漏掉，是因為醫師在等頭痛出現。</p>
+    <p>Bárány 學會 2022 年的診斷標準要求至少 5 次中重度前庭發作、每次 5 分鐘到 72 小時、有偏頭痛病史，且至少一半的發作伴隨偏頭痛特徵。</p>
+    <p>偏頭痛特徵可以是頭痛、畏光畏聲或視覺預兆其中之一，頭痛不必每次都在。</p>
+    <p>台灣的資料很直接。Tu 等人 2025 年分析 2,801 位偏頭痛病人，68.4% 有前庭症狀，15.2% 符合 VM 診斷。</p>
+    <p>機轉上，前庭神經核與三叉神經痛覺路徑在腦幹有重疊的投射，中樞敏化會放大並扭曲視覺、內耳與本體感覺的整合。</p>
+    <p>臨床上最典型的表現是視覺性眩暈：超市貨架走道、手扶梯、閃爍光線、滑手機都可能誘發。</p>
+    <p>病史中值得追問的線索：</p>
+    <ul>
+      <li><strong>過去</strong>：偏頭痛家族史、兒童或青少年期偏頭痛、從小容易暈車、焦慮或恐慌病史</li>
+      <li><strong>現在</strong>：停經前後、懷孕、壓力、睡眠不足、飲食誘發</li>
+      <li><strong>過去的診斷</strong>：曾被說是「非典型梅尼爾氏症」的病人，要回頭想 VM</li>
+    </ul>
+    <p><strong>偽裝成梅尼爾氏症。</strong>Neff 2012 年的研究中，約 38% 的 VM 病人發作時有聽損、耳鳴或耳脹滿；單純梅尼爾氏症病人也有近一半帶有偏頭痛特徵的頭痛，兩者也可能同時存在。</p>
+    <p>梅尼爾氏症的診斷需要聽力圖記錄到低中頻感音性聽損。反覆眩暈多年、聽力圖卻一直正常，就比較不像梅尼爾氏症。</p>
+    <p><strong>偽裝成鼻竇炎。</strong>Schreiber 2004 年收集 2,991 位自認或曾被診斷為「鼻竇性頭痛」的基層病人，已排除影像上的鼻竇感染、發燒與膿性鼻涕，88% 符合偏頭痛型頭痛。</p>
+    <p>這個研究由藥廠贊助，評估者也知道病人過去的診斷，比例可能高估。方向對耳鼻喉科仍然重要。</p>
+    <div class="highlight-box"><span class="highlight-icon">💡</span><span class="highlight-text">耳鼻喉科常是前庭性偏頭痛與「鼻竇性頭痛」的第一站。內視鏡與 CT 乾淨、症狀卻反覆，先問偏頭痛病史與誘發因素，不要再開一輪抗生素。</span></div>
+    <p>治療採階梯式：</p>
+    <ul>
+      <li><strong>誘發因子管理</strong>：規律睡眠與進食、減少咖啡因、記錄飲食與月經週期。Roberts 2021 年讓 28 位確定型 VM 病人只做生活調整 60 天，頭暈與頭痛失能分數都顯著下降，睡眠改善越多的人進步越明顯。</li>
+      <li><strong>預防用藥</strong>：調整 1 到 3 個月仍頻繁發作，再加預防藥物。Mikulec 2012 年的回溯研究以戒咖啡因、nortriptyline、topiramate 依序升級，34 位 VM 病人有 75% 在這條路徑內就獲得足夠改善。單靠戒咖啡因改善的比例並不高，多數人還是需要藥物。</li>
+      <li><strong>急性期用藥</strong>：證據比預期薄弱。Staab 等人 2025 年的隨機試驗中，rizatriptan 對 VM 發作的一小時改善率並未優於安慰劑。</li>
+    </ul>
+
+    <h2 id="sec-5">老年進行性失衡：藥物清創、眼鏡、前庭復健與跨科轉診</h2>
+    <p>高齡病人說「越來越不穩」，很少只是單一器官的問題。</p>
+    <p>白內障讓視覺訊號變差，前庭功能隨年齡下降，膝髖關節退化、頸椎病變與周邊神經病變讓腳底像踩在海綿上，再加上肌力流失與中樞處理變慢。每一項都不嚴重，加總起來就是跌倒。</p>
+    <p>跌倒的代價很實際。國民健康署調查，65 歲以上每 6 人約有 1 人一年內跌倒過，每 12 人有 1 人因跌倒就醫；跌倒也是長者事故傷害死因的第二位。</p>
+    <p>台灣一份涵蓋 19 萬名 65 歲以上髖部骨折病人的全國世代研究，一年內全死因死亡率約一成。</p>
+    <p>這些因素裡最容易被忽略、也最能馬上處理的，是藥物。</p>
+    <p>Marmor 等人 2025 年分析 19 萬名因頭暈就醫的 65 歲以上病人，32% 在 30 天內領了前庭抑制劑，其中七成以上是包括苯二氮平類在內的抗焦慮劑。</p>
+    <p>使用者發生需就醫跌倒的風險是未使用者的 3.33 倍。</p>
+    <p>同一團隊另一份 80 萬名頭暈成人的研究，單看 meclizine，65 歲以上使用者的跌倒風險也是 2.54 倍。</p>
+    <p>兩份研究都是美國保險申報資料，只能證明相關，不能證明因果。但方向和美國老年醫學會 Beers 準則、AAO-HNS 的 BPPV 指引一致：前庭抑制劑不建議常規或長期使用。</p>
+    <div class="highlight-box"><span class="highlight-icon">💡</span><span class="highlight-text">高齡頭暈病人的第一個處置，常常是把藥減掉，而不是再加一種止暈藥。</span></div>
+
+    <div class="data-table-wrap">
+    <table class="data-table">
+      <caption class="data-table-cap">表二　高齡失衡的三項介入：證據強度與要注意的族群</caption>
+      <colgroup><col style="width:24%"><col style="width:42%"><col style="width:34%"></colgroup>
+      <thead><tr><th>介入</th><th>證據</th><th>注意</th></tr></thead>
+      <tbody>
+        <tr><td class="rowhead">停用或減量鎮靜性止暈藥</td><td>兩個大型世代研究：前庭抑制劑使用者跌倒風險約 3.3 倍；meclizine 使用者約 2.5 倍<span class="sub">65 歲以上族群</span></td><td>急性期短期使用可接受；長期使用會延緩中樞代償</td></tr>
+        <tr class="row-emphasis"><td class="rowhead">多焦點改為單焦點遠用眼鏡</td><td>VISIBLE 隨機試驗：整體跌倒未顯著減少；常外出者跌倒減少 40%</td><td>很少外出的長者，戶外跌倒反而增加，不宜一律更換</td></tr>
+        <tr><td class="rowhead">前庭復健</td><td>Cochrane 2015（39 個隨機試驗）：單側周邊前庭功能低下者，中期症狀與功能改善，中等強度證據</td><td>BPPV 應先做耳石復位，復位效果優於前庭復健</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="data-table-note">藥物一列的兩個數字來自不同研究與不同藥物範圍（前庭抑制劑整體／單獨 meclizine），不宜直接比較。</div>
+
+    <p>居家環境同樣要處理：夜燈、浴室與馬桶扶手、樓梯兩側扶手、清空走道雜物，再轉介物理治療做肌力與步態訓練。</p>
+    <p>長輩轉頭就暈，常被一句「頸椎引起的」帶過。頸因性眩暈至今仍是排除性診斷，沒有客觀的確診標準。</p>
+    <p>有揮鞭傷或頸椎退化的病人，轉頭時頭暈，要先排除 BPPV 與後循環血管問題，再考慮頸部。</p>
+    <p>鑑別完確定不是耳朵的問題，工作才做到一半。把收集到的線索整理好，交給對的專科：</p>
+    <ul>
+      <li>暈厥前期、姿勢性低血壓、心悸：心臟內科</li>
+      <li>步態型失衡、帕金森特徵、周邊神經病變：神經內科</li>
+      <li>關節與脊椎退化：骨科或復健科</li>
+      <li>PPPD 或明顯焦慮：身心科合併前庭復健</li>
+    </ul>
+
+  </div>
+
+  <div class="conclusion-box" id="sec-concl">
+    <h2>結論：病人說頭暈，第一個問題該問什麼？</h2>
+    <ul>
+      <li>問診四件事依序是：時間軌跡與誘發條件、耳部的單側線索、其他神經認知與行動問題，最後才是「哪一種暈」</li>
+      <li>時間與聽力矩陣只能分類周邊疾病，每一格都要排除對應的中樞診斷</li>
+      <li>持續性眩暈沒有神經缺損、MRI 正常，仍不能排除後循環中風</li>
+      <li>內視鏡與 CT 乾淨，卻反覆頭暈或臉痛，先問偏頭痛</li>
+      <li>高齡失衡先減鎮靜藥，眼鏡依活動量調整，轉介前庭復健</li>
+    </ul>
+    <p class="conclusion-cta">床邊檢查無法確定是周邊，就轉急診；確定不是耳科問題，把線索交給對的專科，不要只留下一句「耳朵沒事」。</p>
+  </div>
+
+  <div class="faq-section" id="sec-faq">
+    <h2>常見問題</h2>
+    <div class="faq-item">
+      <div class="faq-q">在診所怎麼初步區分前庭神經炎和小腦中風？</div>
+      <div class="faq-a">病人仍在發作、有自發性眼振時做 HINTS。甩頭試驗異常、眼振為單一方向水平眼振、沒有眼位偏斜，三項都符合才支持周邊。任一項指向中樞、無法獨立行走，或檢查者沒有把握，就轉急診。發作 48 小時內的 MRI 正常不代表可以排除。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">前庭性偏頭痛一定要有頭痛嗎？</div>
+      <div class="faq-a">不需要。Bárány 標準要求至少一半的發作伴隨頭痛、畏光畏聲或視覺預兆其中一項即可，很多病人的眩暈發作與頭痛發作是分開的。病史中有偏頭痛、發作時怕光怕吵，就該納入鑑別。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">高齡頭暈病人可以開 meclizine 或鎮靜劑嗎？</div>
+      <div class="faq-a">急性發作嘔吐嚴重時，短期幾天使用可以接受。長期使用會延緩中樞代償，大型世代研究也顯示與跌倒風險上升相關。BPPV 應以耳石復位為主，不需要止暈藥。</div>
+    </div>
+  </div>
+
+  <div class="related-box">
+    <h3>延伸閱讀</h3>
+    <ul class="related-list">
+      <li><a href="bppv-benign-positional-vertigo-guide.html">躺下或起床天旋地轉，是耳石脫落嗎？良性陣發性姿勢性眩暈（BPPV）是什麼、怎麼治</a></li>
+    </ul>
+  </div>
+
+  <!-- 文末作者欄：每篇都放，內容固定不用改 -->
+  <div class="author-box">
+    <img class="author-photo" src="images/dr-chan-author.jpg" alt="詹士奇醫師">
+    <div>
+      <div class="author-label">本文作者</div>
+      <div class="author-name">詹士奇醫師</div>
+      <div class="author-role">耳鼻喉暨頭頸外科專科醫師<br>日和聯合診所院長</div>
+      <a class="author-link" href="../clinic-website/index.html#doctors">查看完整學經歷 →</a>
+    </div>
+  </div>
+
+  <div class="sources">
+    <div class="sources-label">參考文獻</div>
+    <ol class="ref-list">
+      <li>Drachman DA, Hart CW. <a href="https://doi.org/10.1212/WNL.22.4.323" target="_blank" rel="noopener">An approach to the dizzy patient.</a> Neurology. 1972;22(4):323–334.（四種頭暈分類的原始出處）
+        <span class="ref-doi">DOI：10.1212/WNL.22.4.323</span></li>
+      <li>Newman-Toker DE, Cannon LM, Stofferahn ME, et al. <a href="https://doi.org/10.4065/82.11.1329" target="_blank" rel="noopener">Imprecision in patient reports of dizziness symptom quality: a cross-sectional study conducted in an acute care setting.</a> Mayo Clin Proc. 2007;82(11):1329–1340.（872 位急診頭暈病人；約六分鐘後重問，52% 改選不同描述詞；發作時間與誘發因素回答一致可靠）
+        <span class="ref-doi">DOI：10.4065/82.11.1329</span></li>
+      <li>Newman-Toker DE, Edlow JA. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4522574/" target="_blank" rel="noopener">TiTrATE: a novel, evidence-based approach to diagnosing acute dizziness and vertigo.</a> Neurol Clin. 2015;33(3):577–599.（以時間、誘發因素與針對性檢查取代症狀描述分類）
+        <span class="ref-doi">DOI：10.1016/j.ncl.2015.04.011</span></li>
+      <li>Staab JP, Eckhardt-Henn A, Horii A, et al. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9249299/" target="_blank" rel="noopener">Diagnostic criteria for persistent postural-perceptual dizziness (PPPD): consensus document of the committee for the Classification of Vestibular Disorders of the Bárány Society.</a> J Vestib Res. 2017;27(4):191–208.（持續三個月以上；站立、移動、複雜視覺環境加重）
+        <span class="ref-doi">DOI：10.3233/VES-170622</span></li>
+      <li>Trinidade A, Cabreira V, Kaski D, et al. <a href="https://figshare.com/articles/journal_contribution/Treatment_of_persistent_postural-perceptual_dizziness_PPPD_/24948321" target="_blank" rel="noopener">Treatment of persistent postural-perceptual dizziness (PPPD).</a> Curr Treat Options Neurol. 2023;25:281–306.（前庭復健、認知行為治療、SSRI 單獨或合併皆可降低失能分數）
+        <span class="ref-doi">DOI：10.1007/s11940-023-00761-8</span></li>
+      <li>Lopez-Escamez JA, Carey J, Chung WH, et al. <a href="https://doi.org/10.3233/VES-150549" target="_blank" rel="noopener">Diagnostic criteria for Menière's disease.</a> J Vestib Res. 2015;25(1):1–7.（眩暈發作 20 分鐘至 12 小時；需聽力圖記錄低中頻感音性聽損）
+        <span class="ref-doi">DOI：10.3233/VES-150549</span></li>
+      <li>Lempert T, Olesen J, Furman J, et al. <a href="https://doi.org/10.3233/VES-201644" target="_blank" rel="noopener">Vestibular migraine: diagnostic criteria (update).</a> J Vestib Res. 2022;32(1):1–6.（至少 5 次發作、每次 5 分鐘至 72 小時、至少半數發作伴隨偏頭痛特徵）
+        <span class="ref-doi">DOI：10.3233/VES-201644</span></li>
+      <li>Arshad Q, Cousins S, Golding JF, Bronstein AM. <a href="https://doi.org/10.1016/j.jns.2023.120579" target="_blank" rel="noopener">Factors influencing clinical outcome in vestibular neuritis – a focussed review and reanalysis of prospective data.</a> J Neurol Sci. 2023;446:120579.（偏頭痛、續發 BPPV 與視覺依賴和長期失能相關；各相關分析 n 約 22–24）
+        <span class="ref-doi">DOI：10.1016/j.jns.2023.120579</span></li>
+      <li>Kim JS, Cho KH, Lee H. <a href="https://doi.org/10.1016/j.jns.2008.12.002" target="_blank" rel="noopener">Isolated labyrinthine infarction as a harbinger of anterior inferior cerebellar artery territory infarction with normal diffusion-weighted brain MRI.</a> J Neurol Sci. 2009;278(1–2):82–84.（54 例 AICA 梗塞中 4 例以類迷路炎表現起病，當下 MRI 含 DWI 正常）
+        <span class="ref-doi">DOI：10.1016/j.jns.2008.12.002</span></li>
+      <li>Saber Tehrani AS, Kattah JC, Mantokoudis G, et al. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4117176/" target="_blank" rel="noopener">Small strokes causing severe vertigo: frequency of false-negative MRIs and nonlacunar mechanisms.</a> Neurology. 2014;83(2):169–173.（小型中風僅 27% 有局部神經徵象；6–48 小時 MRI 敏感度 47%，HINTS-plus 100%）
+        <span class="ref-doi">DOI：10.1212/WNL.0000000000000573</span></li>
+      <li>Edlow JA, Carpenter C, Akhter M, et al. <a href="https://doi.org/10.1111/acem.14728" target="_blank" rel="noopener">Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): acute dizziness and vertigo in the emergency department.</a> Acad Emerg Med. 2023;30(5):442–486.（HINTS 的適用條件與檢查者訓練要求）
+        <span class="ref-doi">DOI：10.1111/acem.14728</span></li>
+      <li>Tu YH, Huang TC, Tzeng YS, et al. <a href="https://doi.org/10.1212/WNL.0000000000214248" target="_blank" rel="noopener">Prevalence, clinical correlates, and functional implications of vestibular symptoms in patients with migraine.</a> Neurology. 2025;105(9):e214248.（台灣 2,801 位偏頭痛病人；前庭症狀 68.4%、符合 VM 15.2%）
+        <span class="ref-doi">DOI：10.1212/WNL.0000000000214248</span></li>
+      <li>Neff BA, Staab JP, Eggers SD, et al. <a href="https://doi.org/10.1097/MAO.0b013e31825d644a" target="_blank" rel="noopener">Auditory and vestibular symptoms and chronic subjective dizziness in patients with Ménière's disease, vestibular migraine, and Ménière's disease with concomitant vestibular migraine.</a> Otol Neurotol. 2012;33(7):1235–1244.（VM 約 38% 發作時有耳部症狀；單純梅尼爾氏症 49% 有偏頭痛特徵頭痛）
+        <span class="ref-doi">DOI：10.1097/MAO.0b013e31825d644a</span></li>
+      <li>Schreiber CP, Hutchinson S, Webster CJ, et al. <a href="https://doi.org/10.1001/archinte.164.16.1769" target="_blank" rel="noopener">Prevalence of migraine in patients with a history of self-reported or physician-diagnosed "sinus" headache.</a> Arch Intern Med. 2004;164(16):1769–1772.（2,991 人，已排除影像鼻竇感染、發燒與膿涕；88% 符合偏頭痛型頭痛；藥廠贊助、評估者未盲化）
+        <span class="ref-doi">DOI：10.1001/archinte.164.16.1769</span></li>
+      <li>Roberts RA, Watford KE, Picou EM, et al. <a href="https://doi.org/10.1097/MAO.0000000000003297" target="_blank" rel="noopener">Effects of lifestyle modification on vestibular migraine.</a> Otol Neurotol. 2021;42(10):e1537–e1543.（28 位確定型 VM，生活調整 60 天；DHI 與 HDI 顯著改善，睡眠改善與療效相關）
+        <span class="ref-doi">DOI：10.1097/MAO.0000000000003297</span></li>
+      <li>Mikulec AA, Faraji F, Kinsella LJ. <a href="https://doi.org/10.1016/j.amjoto.2011.04.010" target="_blank" rel="noopener">Evaluation of the efficacy of caffeine cessation, nortriptyline, and topiramate therapy in vestibular migraine and complex dizziness of unknown etiology.</a> Am J Otolaryngol. 2012;33(1):121–127.（回溯研究；戒咖啡因改善 14%、nortriptyline 46%、topiramate 25%；VM 組 75% 在此路徑內獲足夠改善）
+        <span class="ref-doi">DOI：10.1016/j.amjoto.2011.04.010</span></li>
+      <li>Staab JP, Eggers SDZ, Jen JC, et al. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12070282/" target="_blank" rel="noopener">Rizatriptan vs placebo for attacks of vestibular migraine: a randomized clinical trial.</a> JAMA Neurol. 2025;82(7):676–686.（一小時眩暈改善率 rizatriptan 48.3%、安慰劑 56.8%）
+        <span class="ref-doi">DOI：10.1001/jamaneurol.2025.1006</span></li>
+      <li>衛生福利部．<a href="https://www.mohw.gov.tw/cp-16-81561-1.html" target="_blank" rel="noopener">「防跌三步」守護長者安全</a>（新聞稿，2026 年 11 月 13 日查閱）。引用國民健康署 110 年國民健康訪問調查：65 歲以上每 6 人有 1 人曾跌倒、每 12 人有 1 人因跌倒就醫；112 年死因統計，跌倒為 65 歲以上事故傷害死因第二位。</li>
+      <li>Hsu IL, Chang CM, Yang DC, et al. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5858421/" target="_blank" rel="noopener">Socioeconomic inequality in one-year mortality of elderly people with hip fracture in Taiwan.</a> Int J Environ Res Public Health. 2018;15(2):352.（2000–2012 年 193,158 名 65 歲以上髖部骨折病人；一年全死因死亡率 10.52%）
+        <span class="ref-doi">DOI：10.3390/ijerph15020352</span></li>
+      <li>Marmor S, Karaca-Mandic P, Adams ME. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12100683/" target="_blank" rel="noopener">Vestibular suppressant utilization and subsequent falls among patients 65 years and older with dizziness.</a> J Am Geriatr Soc. 2025;73(5):1398–1405.（190,348 人；32% 於 30 天內領前庭抑制劑，73% 為抗焦慮劑；就醫跌倒 HR 3.33）
+        <span class="ref-doi">DOI：10.1111/jgs.19377</span></li>
+      <li>Adams ME, Karaca-Mandic P, Marmor S. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12290902/" target="_blank" rel="noopener">Meclizine use and subsequent falls among patients with dizziness.</a> JAMA Otolaryngol Head Neck Surg. 2025;151(9):861–867.（805,454 名頭暈成人；meclizine 使用者跌倒 HR 18–64 歲 2.94、65 歲以上 2.54）
+        <span class="ref-doi">DOI：10.1001/jamaoto.2025.2052</span></li>
+      <li>Bhattacharyya N, Gubbels SP, Schwartz SR, et al. <a href="https://doi.org/10.1177/0194599816689667" target="_blank" rel="noopener">Clinical practice guideline: benign paroxysmal positional vertigo (update).</a> Otolaryngol Head Neck Surg. 2017;156(3 Suppl):S1–S47.（不建議常規使用前庭抑制劑治療 BPPV）
+        <span class="ref-doi">DOI：10.1177/0194599816689667</span></li>
+      <li>Haran MJ, Cameron ID, Ivers RQ, et al. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2876235/" target="_blank" rel="noopener">Effect on falls of providing single lens distance vision glasses to multifocal glasses wearers: VISIBLE randomised controlled trial.</a> BMJ. 2010;340:c2265.（606 人；整體 IRR 0.92 未達顯著；常外出者 IRR 0.60；少外出者戶外跌倒增加）
+        <span class="ref-doi">DOI：10.1136/bmj.c2265</span></li>
+      <li>McDonnell MN, Hillier SL. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11259236/" target="_blank" rel="noopener">Vestibular rehabilitation for unilateral peripheral vestibular dysfunction.</a> Cochrane Database Syst Rev. 2015;1:CD005397.（39 個隨機試驗、2,441 人；中等證據顯示中期症狀與功能改善；BPPV 以復位手法較有效）
+        <span class="ref-doi">DOI：10.1002/14651858.CD005397.pub4</span></li>
+      <li>Brandt T, Bronstein AM. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1737478/" target="_blank" rel="noopener">Cervical vertigo.</a> J Neurol Neurosurg Psychiatry. 2001;71(1):8–12.（頸因性眩暈仍具爭議、缺乏客觀診斷標準）
+        <span class="ref-doi">DOI：10.1136/jnnp.71.1.8</span></li>
+    </ol>
+  </div>
+
+</div>
+
+<footer>
+  <div class="foot-grid">
+    <div class="foot-col">
+      <div class="foot-brand">日和聯合診所</div>
+      <div class="foot-rule"></div>
+      耳鼻喉科・中醫科<br>
+      台南市鹽水區中正路 45 號<br>
+      06-6520182
+    </div>
+    <div class="foot-col">
+      <h4>網站內容</h4>
+      <a href="../clinic-website/index.html#doctors">醫師介紹</a>
+      <a href="../clinic-website/index.html#services">服務項目</a>
+      <a href="../clinic-website/index.html#hours">門診時間</a>
+      <a href="../clinic-website/index.html#contact">聯絡我們</a>
+    </div>
+    <div class="foot-col">
+      <h4>醫學筆記</h4>
+      <a href="../medical-notes.html#ear">耳科</a>
+      <a href="../medical-notes.html#nose">鼻科</a>
+      <a href="../medical-notes.html#throat">喉科</a>
+      <a href="../medical-notes.html#head-neck">頭頸</a>
+      <a href="../medical-notes.html#chronic">慢性病</a>
+      <a href="../medical-notes.html#pediatric">小兒常見疾病</a>
+    </div>
+    <div class="foot-col">
+      <h4>外部連結</h4>
+      <a href="https://lin.ee/ubEEzZv" target="_blank" rel="noopener">LINE 耳鼻喉科</a>
+      <a href="https://lin.ee/t6T6SqJ" target="_blank" rel="noopener">LINE 中醫</a>
+      <a href="https://www.facebook.com/profile.php?id=61584338163667" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/dr.jk347/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    本站衛教資訊不能取代醫師面對面的診斷與治療。文章內容依發表當下的文獻整理，醫學建議可能隨新證據更新。<br>
+    © 2026 日和聯合診所
+  </div>
+</footer>
+
+
+<div class="social-rail">
+  <a class="sr-btn sr-line" href="https://lin.ee/ubEEzZv" target="_blank" rel="noopener" aria-label="加入 LINE 好友（耳鼻喉科）" title="加入 LINE 好友（耳鼻喉科）">
+    <svg viewBox="0 0 24 24" fill="#fff" fill-rule="evenodd" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+  </a>
+  <a class="sr-btn sr-fb" href="https://www.facebook.com/profile.php?id=61584338163667" target="_blank" rel="noopener" aria-label="Facebook 粉絲專頁" title="Facebook 粉絲專頁">
+    <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M15.12 5.32H17V2.14A26.11 26.11 0 0 0 14.26 2C11.54 2 9.68 3.66 9.68 6.7v2.62H6.61v3.56h3.07V22h3.68v-9.12h3.06l.46-3.56h-3.52V7.05c0-1.05.28-1.73 1.76-1.73Z"/></svg>
+  </a>
+  <a class="sr-btn sr-ig" href="https://www.instagram.com/dr.jk347/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+    <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.13 1.38C1.35 2.68.94 3.35.63 4.14.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13.67.67 1.34 1.08 2.13 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.31 1.46-.72 2.13-1.38.67-.67 1.08-1.34 1.38-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.31-.79-.72-1.46-1.38-2.13C21.32 1.35 20.65.94 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0z"/><path d="M12 5.84A6.16 6.16 0 1 0 12 18.16 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8z"/><circle cx="18.41" cy="5.59" r="1.44"/></svg>
+  </a>
+  <button class="sr-btn sr-top" id="srTop" aria-label="回到頂部" title="回到頂部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>
+  </button>
+</div>
+
+<script>
+(function(){
+  var t=document.getElementById('srTop'); if(!t) return;
+  function upd(){ (window.pageYOffset||document.documentElement.scrollTop) > window.innerHeight ? t.classList.add('show') : t.classList.remove('show'); }
+  window.addEventListener('scroll', upd, {passive:true});
+  t.addEventListener('click', function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+  upd();
+})();
+</script>
+
+<script>
+(function () {
+  var navToggle = document.getElementById('navToggle');
+  var navMobilePanel = document.getElementById('navMobilePanel');
+  if (!navToggle || !navMobilePanel) return;
+  navToggle.addEventListener('click', function () {
+    navMobilePanel.classList.toggle('open');
+  });
+  navMobilePanel.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () { navMobilePanel.classList.remove('open'); });
+  });
+})();
+</script>
+
+</body>
+</html>
