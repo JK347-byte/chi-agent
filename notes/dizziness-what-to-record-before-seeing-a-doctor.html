@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>頭暈說不出「怎麼個暈法」？比形容感覺更有用的三件事，以及哪些暈不能等｜日和聯合診所</title>
+  <meta name="description" content="頭暈講不清楚不是你的錯，同一個人隔幾分鐘再問就會改口。看診前先記三件事：每次暈多久、什麼動作會引發、耳朵有沒有一起出狀況。文章附發作時間長度對照圖、記錄表，以及哪些頭暈要直接去急診——手腳正常、影像正常，都不能排除腦部中風。">
+  <meta property="og:title" content="頭暈說不出「怎麼個暈法」？比形容感覺更有用的三件事，以及哪些暈不能等｜日和聯合診所">
+  <meta property="og:description" content="頭暈講不清楚不是你的錯，同一個人隔幾分鐘再問就會改口。看診前先記三件事：每次暈多久、什麼動作會引發、耳朵有沒有一起出狀況。文章附發作時間長度對照圖、記錄表，以及哪些頭暈要直接去急診——手腳正常、影像正常，都不能排除腦部中風。">
+  <meta property="og:type" content="article">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --sage: #7a8c5c;
+      --sage-dark: #5a6e38;
+      --gold: #c8a830;
+      --olive: #2e3318;
+      --cream: #faf8f0;
+      --text: #2d3748;
+      --muted: #718096;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: white;
+      line-height: 1.8;
+    }
+
+    nav {
+      position: sticky; top: 0; background: white;
+      border-bottom: 1px solid #e2e8f0; z-index: 100;
+      padding: 0 24px; display: flex; align-items: center;
+      justify-content: space-between; height: 56px;
+    }
+    .nav-logo { font-size: 16px; font-weight: 700; color: #5a6e38; }
+    .nav-links { display: flex; gap: 24px; }
+    .nav-links a { font-size: 14px; color: var(--muted); text-decoration: none; }
+    .nav-links a:hover { color: var(--sage-dark); }
+    .nav-links a.active { color: var(--sage-dark); font-weight: 700; }
+    .nav-right { display: flex; align-items: center; gap: 20px; }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+      color: var(--text);
+      padding: 4px;
+    }
+
+    .nav-mobile-panel {
+      display: none;
+      flex-direction: column;
+      gap: 2px;
+      position: absolute;
+      top: 56px;
+      left: 0;
+      right: 0;
+      background: white;
+      border-bottom: 1px solid #e2e8f0;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      padding: 16px 24px 20px;
+      z-index: 99;
+    }
+    .nav-mobile-panel.open { display: flex; }
+    .nav-mobile-panel a {
+      font-size: 15px;
+      color: var(--text);
+      text-decoration: none;
+      padding: 10px 4px;
+      border-bottom: 1px solid #f0f4f8;
+    }
+    .nav-mobile-panel a:last-child { border-bottom: none; }
+    .nav-mobile-panel a.active { color: var(--sage-dark); font-weight: 700; }
+
+    @media (max-width: 700px) {
+      .nav-links { display: none; }
+      .nav-toggle { display: block; }
+    }
+
+    .article-header {
+      background: var(--cream);
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+    .article-tag {
+      display: inline-block;
+      background: rgba(122,140,92,0.15);
+      color: var(--sage-dark);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 12px;
+      letter-spacing: 1px;
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+    .article-header h1 {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--olive);
+      line-height: 1.5;
+      margin-bottom: 14px;
+    }
+    .article-meta {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .article-meta strong { color: var(--sage-dark); }
+
+    .container { max-width: 680px; margin: 0 auto; padding: 32px 20px 60px; }
+
+    /* 內容目錄 */
+    .toc-box {
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin-bottom: 28px;
+    }
+    .toc-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--olive);
+      margin-bottom: 10px;
+    }
+    .toc-list { list-style: none; }
+    .toc-list li { counter-increment: toc-counter; margin-bottom: 6px; font-size: 14px; }
+    .toc-list { counter-reset: toc-counter; }
+    .toc-list li a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .toc-list li a:hover { color: var(--sage-dark); }
+    .toc-list li a::before {
+      content: counter(toc-counter) "　";
+      color: var(--sage-dark);
+      font-weight: 700;
+    }
+
+    /* TL;DR / 直接答案區塊 — GEO關鍵：前200字內給具體結論 */
+    .tldr-box {
+      background: rgba(200,168,48,0.08);
+      border-left: 3px solid var(--gold);
+      border-radius: 4px;
+      padding: 18px 20px;
+      margin-bottom: 32px;
+      font-size: 15px;
+      color: var(--text);
+    }
+    .tldr-box ul { margin: 10px 0 10px 20px; }
+    .tldr-box li { margin-bottom: 4px; }
+    .article-body h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--olive);
+      margin: 36px 0 14px;
+      padding-top: 4px;
+      border-top: 2px solid #f0f0e8;
+      padding-top: 20px;
+    }
+    .article-body h2:first-child { border-top: none; padding-top: 0; margin-top: 0; }
+    .article-body p {
+      font-size: 15px;
+      color: var(--text);
+      margin-bottom: 14px;
+    }
+
+    /* H2下方的重點提醒色塊 */
+    .highlight-box {
+      background: rgba(122,140,92,0.08);
+      border-left: 3px solid var(--sage-dark);
+      border-radius: 4px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+    .highlight-box .highlight-icon { font-size: 15px; line-height: 1.6; }
+    .highlight-box .highlight-text {
+      font-size: 14px;
+      color: var(--sage-dark);
+      font-weight: 600;
+      line-height: 1.6;
+    }
+
+    /* 圖表／標註圖片容器（Stage 2 選用）— 兩種並列元件，用哪種見下方HTML範例註解 */
+    .chart-box {
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 16px 12px 12px;
+      margin-bottom: 18px;
+      overflow-x: auto;
+    }
+    .chart-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--olive);
+      margin-bottom: 8px;
+      padding: 0 6px;
+    }
+    .chart-box svg { display: block; min-width: 520px; width: 100%; height: auto; }
+    .chart-note {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 6px;
+      padding: 0 6px;
+    }
+    /* 方案A：真實/AI生成照片＋SVG標籤疊加，用在.chart-box內，viewBox比照圖片再加左側標籤欄寬度 */
+    .annotated-img svg { min-width: 560px; }
+
+    /* 資料表格元件（2026-09-16 新增）— 比較表／判斷表通用 */
+    .data-table-box { margin-bottom: 20px; }
+    .data-table-cap {
+      background: var(--cream);
+      border: 1px solid #e2e8f0;
+      border-bottom: none;
+      border-radius: 8px 8px 0 0;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--olive);
+      text-align: center;
+    }
+    .data-table-wrap { overflow-x: auto; border-radius: 0 0 8px 8px; }
+    .data-table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
+    .data-table thead th {
+      background: var(--sage-dark);
+      color: #fff;
+      font-weight: 700;
+      text-align: left;
+      padding: 11px 13px;
+      font-size: 13.5px;
+    }
+    .data-table th.rowhead, .data-table td.rowhead {
+      font-weight: 700;
+      color: var(--olive);
+      background: rgba(122,140,92,0.07);
+      white-space: nowrap;
+    }
+    .data-table td {
+      padding: 11px 13px;
+      border-bottom: 1px solid #e8eadf;
+      color: var(--text);
+      vertical-align: top;
+      line-height: 1.7;
+    }
+    .data-table tbody tr:nth-child(even) td { background: rgba(122,140,92,0.035); }
+    .data-table tbody tr:last-child td { border-bottom: none; }
+    /* 需要特別強調的那一列（一張表最多用一次）
+       只用底色區分，不加任何額外框線——框線不一致會干擾閱讀 */
+    .data-table tr.row-emphasis td {
+      background: rgba(200,168,48,0.13) !important;
+    }
+    .data-table-note { font-size: 11px; color: var(--muted); margin-top: 6px; padding: 0 2px; }
+
+    /* 參考文獻清單（2026-09-16 改版）— 編號、可點標題、DOI 獨立一行 */
+    .ref-list { margin: 8px 0 0 0; padding-left: 20px; }
+    .ref-list li { margin-bottom: 12px; line-height: 1.75; }
+    .ref-list a { color: var(--sage-dark); }
+    .ref-doi { display: block; font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+    /* FAQ 區塊 — Q&A格式利於AI引擎抓取 */
+    .faq-section {
+      margin-top: 40px;
+      padding-top: 28px;
+      border-top: 2px solid #f0f0e8;
+    }
+    .faq-section h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--olive);
+      margin-bottom: 18px;
+    }
+    .faq-item { margin-bottom: 18px; }
+    .faq-q {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--sage-dark);
+      margin-bottom: 6px;
+    }
+    .faq-a {
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    /* 結論區塊 — 跟內文H2段落明顯區隔，四邊框+底色，文字簡潔 */
+    .conclusion-box {
+      background: rgba(200,168,48,0.08);
+      border: 1px solid var(--gold);
+      border-radius: 8px;
+      padding: 24px 24px 22px;
+      margin-top: 40px;
+    }
+    .conclusion-box h2 {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--olive);
+      margin-bottom: 14px;
+      border-top: none;
+      padding-top: 0;
+    }
+    .conclusion-box ul { margin: 0 0 14px 20px; }
+    .conclusion-box li {
+      font-size: 15px;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .conclusion-cta {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--sage-dark);
+    }
+
+    /* 出處/文獻來源 */
+    .sources {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid #f0f0e8;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .sources-label { font-weight: 700; color: var(--sage-dark); margin-bottom: 6px; }
+
+    footer {
+      background: #1a365d;
+      color: rgba(255,255,255,0.6);
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+    footer strong { color: white; }
+
+    /* 導覽列手機版（因加入「衛教」為 6 項） */
+    @media (max-width:640px){
+      nav { padding: 0 14px; }
+      .nav-logo { font-size: 14px; }
+      .nav-links { gap: 12px; }
+      .nav-links a { font-size: 12.5px; }
+    }
+
+    /* 延伸閱讀（條列式） */
+    .related-box { margin-top: 36px; padding-top: 22px; border-top: 2px solid #f0f0e8; }
+    .related-box h3 { font-size: 18px; font-weight: 800; color: var(--olive); margin-bottom: 12px; }
+    .related-list { margin: 0; padding-left: 20px; }
+    .related-list li { font-size: 15px; line-height: 1.75; margin-bottom: 10px; }
+    .related-list a { color: var(--sage-dark); text-decoration: none; font-weight: 600; }
+    .related-list a:hover { text-decoration: underline; }
+
+    /* 文末作者欄 */
+    .author-box { display:flex; gap:22px; align-items:center; background:var(--cream); border-left:3px solid var(--gold); border-radius:10px; padding:22px 24px; margin-top:36px; }
+    .author-photo { width:168px; height:168px; border-radius:10px; object-fit:cover; flex-shrink:0; }
+    .author-label { font-size:12px; font-weight:700; color:var(--gold); letter-spacing:1.5px; margin-bottom:5px; }
+    .author-name { font-size:21px; font-weight:800; color:var(--olive); margin-bottom:8px; }
+    .author-role { font-size:14px; color:var(--text); line-height:1.8; margin-bottom:10px; }
+    .author-link { font-size:14px; font-weight:700; color:var(--sage-dark); text-decoration:none; }
+    .author-link:hover { text-decoration:underline; }
+    @media (max-width:560px){
+      .author-box{ flex-direction:column; align-items:center; text-align:center; gap:16px; }
+      .author-photo{ width:210px; height:210px; }
+    }
+
+    /* 四欄頁尾 */
+    footer { background:#1a365d; color:rgba(255,255,255,0.62); padding:44px 24px 24px; font-size:13px; line-height:1.9; text-align:left; }
+    .foot-grid { max-width:900px; margin:0 auto; display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:30px; }
+    .foot-brand { font-size:17px; font-weight:800; color:#fff; margin-bottom:10px; }
+    .foot-rule { width:40px; height:2px; background:#c8a830; border-radius:2px; margin-bottom:14px; }
+    .foot-col h4 { font-size:13px; font-weight:700; color:#c8a830; margin-bottom:12px; letter-spacing:.5px; }
+    .foot-col a { display:block; color:rgba(255,255,255,0.68); text-decoration:none; margin-bottom:8px; }
+    .foot-col a:hover { color:#fff; }
+    .foot-bottom { max-width:900px; margin:30px auto 0; padding-top:18px; border-top:1px solid rgba(255,255,255,0.14); font-size:12px; color:rgba(255,255,255,0.45); line-height:1.8; }
+    @media (max-width:760px){ .foot-grid{ grid-template-columns:1fr 1fr; gap:24px; } }
+    @media (max-width:440px){ .foot-grid{ grid-template-columns:1fr; } }
+
+    /* ── 右側固定社群列（2026-09-16）── */
+    .social-rail { position:fixed; right:16px; top:50%; transform:translateY(-50%); display:flex; flex-direction:column; gap:10px; z-index:200; }
+    .sr-btn { width:48px; height:48px; border-radius:50%; display:flex; align-items:center; justify-content:center; box-shadow:0 2px 8px rgba(0,0,0,.12); transition:transform .15s, box-shadow .15s, opacity .18s; border:none; padding:0; cursor:pointer; text-decoration:none; opacity:.5; }
+    .sr-btn:hover { transform:translateY(-2px); box-shadow:0 5px 16px rgba(0,0,0,.26); opacity:1; }
+    .sr-btn svg { width:26px; height:26px; display:block; }
+    .sr-line { background:#06C755; }
+    .sr-fb   { background:#1877F2; }
+    .sr-ig   { background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF,#515BD4); }
+    .sr-top  { background:rgba(46,51,24,.78); opacity:0; pointer-events:none; transition:opacity .25s; }
+    .sr-top.show { opacity:.5; }
+    .sr-top.show { pointer-events:auto; }
+    @media (max-width:760px){
+      .social-rail { right:10px; top:auto; bottom:16px; transform:none; gap:8px; }
+      .sr-btn { width:40px; height:40px; box-shadow:0 2px 8px rgba(0,0,0,.22); }
+      .sr-btn svg { width:21px; height:21px; }
+    }
+    /* 內文列點縮排與表格次要小字（2026-11-13 補入範本） */
+    .article-body ul { margin: 6px 0 16px 22px; }
+    .article-body li { margin-bottom: 6px; line-height: 1.8; }
+    .data-table-note { margin-bottom: 18px; }
+    .data-table .sub { display: block; font-size: 12px; color: var(--muted); margin-top: 3px; line-height: 1.5; }
+
+    .redflag-box {
+      background: #fff5f5;
+      border: 2px solid #e05252;
+      border-radius: 10px;
+      padding: 18px 22px;
+      margin: 22px 0 8px;
+    }
+    .redflag-title {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: #b32020;
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+    .redflag-box ul { margin: 0 0 10px 20px; }
+    .redflag-box li {
+      font-size: 15px;
+      line-height: 1.85;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .redflag-note {
+      font-size: 13.5px;
+      line-height: 1.8;
+      color: #8a3a3a;
+      border-top: 1px dashed #f0b8b8;
+      padding-top: 10px;
+    }
+  </style>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QVDC8S9N38"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QVDC8S9N38');
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">日和聯合診所</div>
+  <div class="nav-right">
+    <div class="nav-links">
+      <a href="../clinic-website/index.html#doctors">醫師</a>
+      <a href="../clinic-website/index.html#services">服務</a>
+      <a href="../clinic-website/index.html#hours">時間</a>
+      <a href="../clinic-website/index.html#contact">聯絡</a>
+      <a href="../education.html">衛教</a>
+      <a href="../medical-notes.html" class="active">筆記</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="開啟選單">☰</button>
+  </div>
+</nav>
+
+<div class="nav-mobile-panel" id="navMobilePanel">
+  <a href="../clinic-website/index.html#doctors">醫師</a>
+  <a href="../clinic-website/index.html#services">服務</a>
+  <a href="../clinic-website/index.html#hours">時間</a>
+  <a href="../clinic-website/index.html#contact">聯絡</a>
+  <a href="../education.html">衛教</a>
+  <a href="../medical-notes.html" class="active">筆記</a>
+</div>
+
+<div class="article-header">
+  <div class="article-tag">耳科</div>
+  <h1>頭暈說不出「怎麼個暈法」？比形容感覺更有用的三件事，以及哪些暈不能等</h1>
+  <div class="article-meta">詹士奇醫師撰文 · <strong>2026-11-27 最後更新</strong></div>
+</div>
+
+<div class="container">
+
+  <div class="toc-box">
+    <div class="toc-header"><span>📑</span><span>內容目錄</span></div>
+    <ol class="toc-list">
+      <li><a href="#sec-1">說不清楚不是你的錯：為什麼「怎麼個暈法」這一題這麼難答</a></li>
+      <li><a href="#sec-2">第一件事：暈多久——幾秒鐘、幾小時，還是一整天都在暈</a></li>
+      <li><a href="#sec-3">第二件事：什麼動作會引發——躺下翻身，還是站起來的那一瞬間</a></li>
+      <li><a href="#sec-4">第三件事：耳朵有沒有一起出狀況——聽力、耳鳴、悶脹與耳痛</a></li>
+      <li><a href="#sec-5">哪些頭暈不要等門診：中風也可能只表現成「很暈」</a></li>
+      <li><a href="#sec-6">暈很久了、檢查卻都正常，接下來還能做什麼</a></li>
+      <li><a href="#sec-concl">結論：下次頭暈，今天就能做的幾件事</a></li>
+      <li><a href="#sec-faq">常見問題</a></li>
+    </ol>
+  </div>
+
+  <div class="tldr-box">
+    <ul>
+      <li>說不出「怎麼個暈法」很正常。同一個人隔幾分鐘再問一次，答案常常就變了，醫師其實不太靠這一題下判斷。</li>
+      <li>真正幫得上忙的是三件你自己記得住的事：<strong>暈多久</strong>、<strong>什麼動作會引發</strong>、<strong>耳朵有沒有一起出狀況</strong>。</li>
+      <li>有一組情況不要等門診，直接去急診——下面那個紅框就是。</li>
+      <li>暈了很久、檢查卻都正常，不代表沒病也不是想太多，還有幾個方向可以查。</li>
+    </ul>
+  </div>
+
+  <div class="redflag-box">
+    <div class="redflag-title">🚨 出現這些，不要等門診，直接去急診</div>
+    <ul>
+      <li>突然很厲害的頭痛，或脖子後方劇痛</li>
+      <li>沒辦法自己坐穩、沒辦法自己走</li>
+      <li>看東西變成兩個、講話含糊不清、吞東西會嗆</li>
+      <li>一邊的手腳發麻或沒力氣、一邊臉歪</li>
+      <li>本來就有高血壓、糖尿病、高血脂或抽菸，這次卻一直暈停不下來</li>
+    </ul>
+    <div class="redflag-note">這些不是「暈得比較嚴重」而已，是腦部出問題的徵象。送醫時間會影響後果，不要先觀察一晚。</div>
+  </div>
+
+  <div class="article-body">
+
+    <h2 id="sec-1">說不清楚不是你的錯：為什麼「怎麼個暈法」這一題這麼難答</h2>
+    <p>診間最常出現的卡關，不是病人講太少，是這一題真的很難答。</p>
+    <p>我問「是天旋地轉，還是頭重重的快昏倒」，病人想一想說天旋地轉；過兩句話描述起發作經過，又變成「其實比較像踩不到地」。</p>
+    <p>這不是記性不好。研究把同一批急診頭暈病人隔幾分鐘重問一次，超過一半的人換了答案。</p>
+    <p>原因很單純：暈的感覺本來就難用詞彙切開，而且當下又慌又想吐，注意力根本不在「我現在是哪一種暈」。</p>
+    <div class="highlight-box"><span class="highlight-icon">💡</span><span class="highlight-text">所以如果你講不出來，不用覺得自己沒把病情說清楚。醫師真正拿來判斷的，是下面那三件比較穩定、你事後回想也不會變的事。</span></div>
+
+    <h2 id="sec-2">第一件事：暈多久——幾秒鐘、幾小時，還是一整天都在暈</h2>
+    <p>這是最有價值的一件事，因為不同原因造成的頭暈，時間長度差很多。</p>
+    <p>要記的不是「我暈了三個月」，而是<strong>每一次發作持續多久</strong>。從開始暈到緩下來，是半分鐘，還是半天。</p>
+
+    <div class="chart-box">
+      <svg viewBox="0 0 880 330" role="img" aria-label="四種常見頭暈的每次發作時間長度對照">
+        <rect x="0" y="0" width="880" height="330" fill="#fdfdfb"/>
+        <text x="20" y="34" font-size="16" font-weight="700" fill="#2e3318">每一次發作，大概會暈多久</text>
+        <text x="20" y="56" font-size="13" fill="#718096">橫軸是時間長度（刻度間距不等，為了把幾秒和好幾天放進同一張圖）</text>
+        <text x="160" y="103" font-size="13.5" font-weight="700" fill="#2d3748" text-anchor="end">耳石脫落（BPPV）</text>
+        <rect x="252.2" y="88" width="126.9" height="21" rx="5" fill="#7a8c5c"/>
+        <text x="252.2" y="124" font-size="12" fill="#718096">每次多半幾秒到一分鐘</text>
+        <text x="160" y="159" font-size="13.5" font-weight="700" fill="#2d3748" text-anchor="end">前庭性偏頭痛</text>
+        <rect x="461.3" y="144" width="345.3" height="21" rx="5" fill="#c8a830"/>
+        <text x="461.3" y="180" font-size="12" fill="#718096">每次 5 分鐘到 3 天</text>
+        <text x="160" y="215" font-size="13.5" font-weight="700" fill="#2d3748" text-anchor="end">梅尼爾氏症</text>
+        <rect x="532.1" y="200" width="183.0" height="21" rx="5" fill="#5a6e38"/>
+        <text x="532.1" y="236" font-size="12" fill="#718096">每次 20 分鐘到 12 小時</text>
+        <text x="160" y="271" font-size="13.5" font-weight="700" fill="#2d3748" text-anchor="end">內耳神經發炎</text>
+        <rect x="750.5" y="256" width="99.4" height="21" rx="5" fill="#b5704a"/>
+        <path d="M852 256 l12 10 l-12 10 z" fill="#b5704a"/>
+        <text x="862" y="292" font-size="12" fill="#718096" text-anchor="end">一次連續暈好幾天，之後逐週變好</text>
+        <line x1="170" y1="302" x2="868" y2="302" stroke="#cbd5e0" stroke-width="1.5"/>
+        <line x1="170.0" y1="298" x2="170.0" y2="306" stroke="#cbd5e0" stroke-width="1.5"/>
+        <text x="170.0" y="322" font-size="11.5" fill="#718096" text-anchor="middle">1 秒</text>
+        <line x1="379.1" y1="298" x2="379.1" y2="306" stroke="#cbd5e0" stroke-width="1.5"/>
+        <text x="379.1" y="322" font-size="11.5" fill="#718096" text-anchor="middle">1 分鐘</text>
+        <line x1="496.7" y1="298" x2="496.7" y2="306" stroke="#cbd5e0" stroke-width="1.5"/>
+        <text x="496.7" y="322" font-size="11.5" fill="#718096" text-anchor="middle">10 分鐘</text>
+        <line x1="588.2" y1="298" x2="588.2" y2="306" stroke="#cbd5e0" stroke-width="1.5"/>
+        <text x="588.2" y="322" font-size="11.5" fill="#718096" text-anchor="middle">1 小時</text>
+        <line x1="715.1" y1="298" x2="715.1" y2="306" stroke="#cbd5e0" stroke-width="1.5"/>
+        <text x="715.1" y="322" font-size="11.5" fill="#718096" text-anchor="middle">12 小時</text>
+        <line x1="806.6" y1="298" x2="806.6" y2="306" stroke="#cbd5e0" stroke-width="1.5"/>
+        <text x="806.6" y="322" font-size="11.5" fill="#718096" text-anchor="middle">3 天</text>
+        <line x1="849.9" y1="298" x2="849.9" y2="306" stroke="#cbd5e0" stroke-width="1.5"/>
+        <text x="849.9" y="322" font-size="11.5" fill="#718096" text-anchor="middle">7 天</text>
+        </svg>
+      <div class="chart-note">圖一　每一次發作的典型長度。耳石脫落每次很短但一天可以犯很多次；內耳神經發炎是一次連續暈好幾天，不是一陣一陣的。時間長度依國際醫學會的診斷標準整理。</div>
+    </div>
+
+    <p>兩個最容易混淆的要特別分清楚。</p>
+    <p><strong>「一陣一陣」和「一直暈」不一樣。</strong>一陣一陣是暈完會停、中間完全正常；一直暈是躺著也暈、睜眼閉眼都在暈，連續好幾天沒有斷過。</p>
+    <p><strong>「暈了三個月」通常不是發作持續三個月。</strong>多半是這三個月裡犯了很多次。這兩種講法指向完全不同的病。</p>
+
+    <h2 id="sec-3">第二件事：什麼動作會引發——躺下翻身，還是站起來的那一瞬間</h2>
+    <p>第二件事是誘發動作，它同樣不會隨著回想而改變。</p>
+    <p>請注意「做什麼的當下開始暈」，而不是「暈的時候我在做什麼」。</p>
+    <ul>
+      <li><strong>躺下、翻身、抬頭拿高處東西</strong>才暈，坐著不動不暈：最常見的是耳石脫落。</li>
+      <li><strong>從坐到站、從蹲到起身</strong>的那幾秒眼前發黑：比較像血壓或心臟的問題，不是耳朵。</li>
+      <li><strong>走在賣場貨架走道、搭手扶梯、滑手機</strong>就不舒服：常見於偏頭痛體質或長期頭暈的人。</li>
+      <li><strong>什麼都沒做就突然暈起來</strong>：這一類要特別留意，第五節會講。</li>
+    </ul>
+    <div class="highlight-box"><span class="highlight-icon">💡</span><span class="highlight-text">如果分不出來，有個方法很有效：發作時請家人幫你錄一小段影片，拍你的臉和眼睛。眼睛的跳動方式是醫師判斷的重要依據，而它在門診時通常已經停了。</span></div>
+
+    <h2 id="sec-4">第三件事：耳朵有沒有一起出狀況——聽力、耳鳴、悶脹與耳痛</h2>
+    <p>第三件事是耳朵，重點在<strong>有沒有分邊</strong>。</p>
+    <p>兩邊一起的耳鳴、兩邊一樣的聽力退化，多半和這次頭暈沒有直接關係。單邊的變化才是線索。</p>
+
+    <div class="data-table-wrap">
+    <table class="data-table">
+      <caption class="data-table-cap">表一　看診前可以先記下來的三件事</caption>
+      <colgroup><col style="width:26%"><col style="width:40%"><col style="width:34%"></colgroup>
+      <thead><tr><th>要記什麼</th><th>怎麼記才有用</th><th>常見的寫法</th></tr></thead>
+      <tbody>
+        <tr><td class="rowhead">每次暈多久</td><td>從開始暈到緩下來，不是從第一次發作到今天</td><td>「每次大概半分鐘」「一次暈兩三個小時」「連續暈了三天沒停」</td></tr>
+        <tr><td class="rowhead">什麼動作會引發</td><td>做什麼的當下開始暈；想不到就寫「沒做什麼就暈了」</td><td>「翻身就天旋地轉」「站起來眼前黑」「沒有誘因」</td></tr>
+        <tr><td class="rowhead">耳朵有沒有變化</td><td>分左右，並註明是這次才出現還是本來就有</td><td>「這次右耳悶悶的、聽不太清楚」「左耳耳鳴變大聲」</td></tr>
+        <tr><td class="rowhead">（加分）發作頻率</td><td>這個月犯幾次，有沒有越來越頻繁</td><td>「這兩週犯了五次」「以前一年一次，現在每週都有」</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p>耳朵這一欄裡，有兩種情況要提早講出來。</p>
+    <p><strong>同一邊耳朵突然聽不清楚，又很暈。</strong>不要先當成重聽，這需要盡快評估。</p>
+    <p><strong>耳朵痛，或流出分泌物。</strong>這可能是中耳的發炎或囊腫侵犯到內耳，耳鼻喉科會先看耳膜。</p>
+
+    <h2 id="sec-5">哪些頭暈不要等門診：中風也可能只表現成「很暈」</h2>
+    <p>這一節是整篇最重要的部分，也是文章一開頭就先把紅框放上去的原因。</p>
+    <p>大部分的頭暈是內耳問題，會好。但有一小部分是腦部後方（控制平衡的小腦和腦幹）的中風，而它可能<strong>看起來跟內耳發炎一模一樣</strong>。</p>
+    <p>有三件事值得你知道，因為它們會影響你怎麼看待檢查結果。</p>
+    <p><strong>一、手腳正常不等於沒事。</strong>這類中風的病人，多數沒有出現手腳無力、講話不清這些典型症狀，只是很暈、站不穩、一直吐。</p>
+    <p><strong>二、剛發作時照電腦斷層或核磁共振，可能照不出來。</strong>影像在發作最初那一兩天常常是正常的，正常不等於排除。</p>
+    <p><strong>三、所以醫師會當場看你的眼睛。</strong>甩頭、看左右、遮眼再放開，這些床邊檢查在早期比影像更能分辨是內耳還是腦。看起來很陽春，但它是有根據的做法。</p>
+    <div class="highlight-box"><span class="highlight-icon">💡</span><span class="highlight-text">如果你或家人出現紅框裡任何一項，請直接到急診，不要掛號等明天的門診，也不要因為「影像正常」就安心回家。沒辦法自己坐穩、沒辦法自己走，是其中最不該忽略的一項。</span></div>
+
+    <h2 id="sec-6">暈很久了、檢查卻都正常，接下來還能做什麼</h2>
+    <p>另一群人的困擾剛好相反：暈很久了，內視鏡、抽血、影像全部正常，被告知「沒什麼問題」，但人就是不舒服。</p>
+    <p>檢查正常不等於沒病，只是表示沒有長東西、沒有出血。以下幾個方向，值得回頭跟醫師討論。</p>
+
+    <div class="data-table-wrap">
+    <table class="data-table">
+      <caption class="data-table-cap">表二　檢查都正常卻一直暈，常見的幾個方向</caption>
+      <colgroup><col style="width:30%"><col style="width:40%"><col style="width:30%"></colgroup>
+      <thead><tr><th>可能是什麼</th><th>比較像的樣子</th><th>處理的方向</th></tr></thead>
+      <tbody>
+        <tr><td class="rowhead">前庭性偏頭痛</td><td>反覆發作、聽力檢查一直正常；本人或家人有偏頭痛、從小容易暈車；睡不好或壓力大就犯</td><td>先調睡眠、進食與咖啡因，不夠再加預防用藥</td></tr>
+        <tr><td class="rowhead">暈過一次之後的後遺狀態</td><td>急性那次好了，卻一直覺得晃；站著、走動、在人多或貨架多的地方更明顯</td><td>平衡訓練為主，合併處理焦慮；不是想太多</td></tr>
+        <tr><td class="rowhead">藥物造成的</td><td>長期在吃止暈藥、安眠鎮定類藥物，越吃越暈也越容易跌倒</td><td>請醫師重新檢視藥單，減藥往往比加藥有效</td></tr>
+        <tr><td class="rowhead">長輩的多重因素</td><td>不是天旋地轉，是「越來越不穩」，眼睛、腿力、關節一起退化</td><td>減鎮靜藥、眼鏡依活動調整、轉介前庭復健與防跌</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p>其中最常被忽略的是止暈藥。</p>
+    <p>它在發作當下很有用，但長期吃會讓大腦遲遲不去重新適應，反而拖慢恢復，對長輩還會增加跌倒風險。</p>
+    <p>覺得自己好像一直靠它撐著，就該回診談減藥，而不是自己續藥。</p>
+
+  </div>
+
+  <div class="conclusion-box" id="sec-concl">
+    <h2>結論：下次頭暈，今天就能做的幾件事</h2>
+    <ul>
+      <li>在手機備忘錄記三件事：<strong>每次暈多久、什麼動作會引發、耳朵有沒有變化</strong>，比形容「怎麼個暈法」有用得多</li>
+      <li>發作當下如果有人在旁邊，請他錄一小段你的臉和眼睛</li>
+      <li>出現紅框裡任何一項，直接去急診；影像正常也不要就此安心</li>
+      <li>止暈藥不要自己長期吃下去，覺得停不掉就回診談減藥</li>
+      <li>暈過一次之後怕到不敢動，反而好得慢；在安全範圍內動起來，是復原的一部分</li>
+    </ul>
+    <p class="conclusion-cta">如果已經跑過幾科都說正常，把這三件事整理好再來一趟，常常就能把範圍縮小。預約專線 06-6520182。</p>
+  </div>
+
+  <div class="faq-section" id="sec-faq">
+    <h2>常見問題</h2>
+
+    <div class="faq-item">
+      <div class="faq-q">頭暈可以先自己去藥局買止暈藥嗎？</div>
+      <div class="faq-a">急性發作當下短期使用是合理的，但不要變成長期常備。止暈藥會壓住大腦重新適應的過程，吃久了反而好得慢，長輩還會增加跌倒風險。如果你發現自己已經連續吃好幾週，那是回診的理由，不是再買一盒的理由。</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">頭暈一定要照電腦斷層或核磁共振嗎？</div>
+      <div class="faq-a">多數頭暈不需要。影像對內耳問題幾乎看不出東西，而剛中風的那一兩天也可能照不出來，所以「照了正常」並不等於安全。醫師會先用床邊的眼睛檢查和病程來判斷，再決定要不要照、什麼時候照。</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">天旋地轉一定是耳石脫落嗎？</div>
+      <div class="faq-a">不一定。耳石脫落的特徵是<strong>姿勢誘發</strong>而且<strong>每次很短</strong>：躺下或翻身時犯，幾秒到一分鐘就緩下來，不動就不暈。如果是躺著不動也一直暈、連續好幾天，那不是耳石，要另外評估。</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">我的頭暈是不是頸椎引起的？</div>
+      <div class="faq-a">「頸椎性眩暈」在醫學上一直是有爭議的診斷，沒有可靠的檢查能確認它，臨床上通常是排除其他原因之後才會考慮。脖子僵硬和頭暈常常同時出現，但同時出現不等於其中一個造成另一個。建議先把內耳、血壓與神經方面的原因查清楚，不要太早停在頸椎這個答案上。</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">頭暈該看哪一科？</div>
+      <div class="faq-a">如果有紅框裡的情況，先去急診。沒有的話，天旋地轉、耳鳴、聽力變化、耳朵悶脹，耳鼻喉科是合理的第一站；站起來眼前發黑、心悸，從心臟內科或家醫科開始；走路不穩合併手抖或動作變慢，神經內科比較對口。把那三件事記好帶去，哪一科都會比較順。</div>
+    </div>
+  </div>
+
+  <div class="related-box">
+    <h3>延伸閱讀</h3>
+    <ul class="related-list">
+      <li><a href="bppv-benign-positional-vertigo-guide.html">躺下或起床天旋地轉，是耳石脫落嗎？良性陣發性姿勢性眩暈（BPPV）是什麼、怎麼治</a></li>
+      <li><a href="dizziness-vertigo-timing-differential-clinical-note.html">（醫療人員版）病人說「頭暈」，先問哪一種暈還是先問暈多久？從時間軌跡、2×2 矩陣到中樞警訊的頭暈鑑別</a></li>
+    </ul>
+  </div>
+
+<div class="author-box">
+    <img class="author-photo" src="images/dr-chan-author.jpg" alt="詹士奇醫師">
+    <div>
+      <div class="author-label">本文作者</div>
+      <div class="author-name">詹士奇醫師</div>
+      <div class="author-role">耳鼻喉暨頭頸外科專科醫師<br>日和聯合診所院長</div>
+      <a class="author-link" href="../clinic-website/index.html#doctors">查看完整學經歷 →</a>
+    </div>
+  </div>
+
+  <div class="sources">
+    <div class="sources-label">參考文獻</div>
+    <ol class="ref-list">
+      <li>Newman-Toker DE, Cannon LM, Stofferahn ME, et al. <a href="https://doi.org/10.4065/82.11.1329" target="_blank" rel="noopener">Imprecision in patient reports of dizziness symptom quality: a cross-sectional study conducted in an acute care setting.</a> Mayo Clin Proc. 2007;82(11):1329–1340.（872 位急診頭暈病人；約六分鐘後重問，52% 改選不同描述詞；發作時間與誘發因素回答一致可靠）
+        <span class="ref-doi">DOI：10.4065/82.11.1329</span></li>
+      <li>Newman-Toker DE, Edlow JA. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4522574/" target="_blank" rel="noopener">TiTrATE: a novel, evidence-based approach to diagnosing acute dizziness and vertigo.</a> Neurol Clin. 2015;33(3):577–599.（以時間、誘發因素與針對性檢查取代症狀描述分類）
+        <span class="ref-doi">DOI：10.1016/j.ncl.2015.04.011</span></li>
+      <li>Lopez-Escamez JA, Carey J, Chung WH, et al. <a href="https://doi.org/10.3233/VES-150549" target="_blank" rel="noopener">Diagnostic criteria for Menière's disease.</a> J Vestib Res. 2015;25(1):1–7.（眩暈發作 20 分鐘至 12 小時；需聽力圖記錄低中頻感音性聽損）
+        <span class="ref-doi">DOI：10.3233/VES-150549</span></li>
+      <li>Lempert T, Olesen J, Furman J, et al. <a href="https://doi.org/10.3233/VES-201644" target="_blank" rel="noopener">Vestibular migraine: diagnostic criteria (update).</a> J Vestib Res. 2022;32(1):1–6.（至少 5 次發作、每次 5 分鐘至 72 小時、至少半數發作伴隨偏頭痛特徵）
+        <span class="ref-doi">DOI：10.3233/VES-201644</span></li>
+      <li>Bhattacharyya N, Gubbels SP, Schwartz SR, et al. <a href="https://doi.org/10.1177/0194599816689667" target="_blank" rel="noopener">Clinical practice guideline: benign paroxysmal positional vertigo (update).</a> Otolaryngol Head Neck Surg. 2017;156(3 Suppl):S1–S47.（不建議常規使用前庭抑制劑治療 BPPV）
+        <span class="ref-doi">DOI：10.1177/0194599816689667</span></li>
+      <li>Staab JP, Eckhardt-Henn A, Horii A, et al. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9249299/" target="_blank" rel="noopener">Diagnostic criteria for persistent postural-perceptual dizziness (PPPD): consensus document of the committee for the Classification of Vestibular Disorders of the Bárány Society.</a> J Vestib Res. 2017;27(4):191–208.（持續三個月以上；站立、移動、複雜視覺環境加重）
+        <span class="ref-doi">DOI：10.3233/VES-170622</span></li>
+      <li>Saber Tehrani AS, Kattah JC, Mantokoudis G, et al. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4117176/" target="_blank" rel="noopener">Small strokes causing severe vertigo: frequency of false-negative MRIs and nonlacunar mechanisms.</a> Neurology. 2014;83(2):169–173.（小型中風僅 27% 有局部神經徵象；6–48 小時 MRI 敏感度 47%，HINTS-plus 100%）
+        <span class="ref-doi">DOI：10.1212/WNL.0000000000000573</span></li>
+      <li>Edlow JA, Carpenter C, Akhter M, et al. <a href="https://doi.org/10.1111/acem.14728" target="_blank" rel="noopener">Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): acute dizziness and vertigo in the emergency department.</a> Acad Emerg Med. 2023;30(5):442–486.（HINTS 的適用條件與檢查者訓練要求）
+        <span class="ref-doi">DOI：10.1111/acem.14728</span></li>
+      <li>Marmor S, Karaca-Mandic P, Adams ME. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12100683/" target="_blank" rel="noopener">Vestibular suppressant utilization and subsequent falls among patients 65 years and older with dizziness.</a> J Am Geriatr Soc. 2025;73(5):1398–1405.（190,348 人；32% 於 30 天內領前庭抑制劑，73% 為抗焦慮劑；就醫跌倒 HR 3.33）
+        <span class="ref-doi">DOI：10.1111/jgs.19377</span></li>
+      <li>McDonnell MN, Hillier SL. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11259236/" target="_blank" rel="noopener">Vestibular rehabilitation for unilateral peripheral vestibular dysfunction.</a> Cochrane Database Syst Rev. 2015;1:CD005397.（39 個隨機試驗、2,441 人；中等證據顯示中期症狀與功能改善；BPPV 以復位手法較有效）
+        <span class="ref-doi">DOI：10.1002/14651858.CD005397.pub4</span></li>
+      <li>Brandt T, Bronstein AM. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1737478/" target="_blank" rel="noopener">Cervical vertigo.</a> J Neurol Neurosurg Psychiatry. 2001;71(1):8–12.（頸因性眩暈仍具爭議、缺乏客觀診斷標準）
+        <span class="ref-doi">DOI：10.1136/jnnp.71.1.8</span></li>
+      <li>衛生福利部．<a href="https://www.mohw.gov.tw/cp-16-81561-1.html" target="_blank" rel="noopener">「防跌三步」守護長者安全</a>（新聞稿，2026 年 11 月 13 日查閱）。引用國民健康署 110 年國民健康訪問調查：65 歲以上每 6 人有 1 人曾跌倒、每 12 人有 1 人因跌倒就醫；112 年死因統計，跌倒為 65 歲以上事故傷害死因第二位。</li>
+    </ol>
+  </div>
+
+</div>
+
+<footer>
+  <div class="foot-grid">
+    <div class="foot-col">
+      <div class="foot-brand">日和聯合診所</div>
+      <div class="foot-rule"></div>
+      耳鼻喉科・中醫科<br>
+      台南市鹽水區中正路 45 號<br>
+      06-6520182
+    </div>
+    <div class="foot-col">
+      <h4>網站內容</h4>
+      <a href="../clinic-website/index.html#doctors">醫師介紹</a>
+      <a href="../clinic-website/index.html#services">服務項目</a>
+      <a href="../clinic-website/index.html#hours">門診時間</a>
+      <a href="../clinic-website/index.html#contact">聯絡我們</a>
+    </div>
+    <div class="foot-col">
+      <h4>醫學筆記</h4>
+      <a href="../medical-notes.html#ear">耳科</a>
+      <a href="../medical-notes.html#nose">鼻科</a>
+      <a href="../medical-notes.html#throat">喉科</a>
+      <a href="../medical-notes.html#head-neck">頭頸</a>
+      <a href="../medical-notes.html#chronic">慢性病</a>
+      <a href="../medical-notes.html#pediatric">小兒常見疾病</a>
+    </div>
+    <div class="foot-col">
+      <h4>外部連結</h4>
+      <a href="https://lin.ee/ubEEzZv" target="_blank" rel="noopener">LINE 耳鼻喉科</a>
+      <a href="https://lin.ee/t6T6SqJ" target="_blank" rel="noopener">LINE 中醫</a>
+      <a href="https://www.facebook.com/profile.php?id=61584338163667" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/dr.jk347/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    本站衛教資訊不能取代醫師面對面的診斷與治療。文章內容依發表當下的文獻整理，醫學建議可能隨新證據更新。<br>
+    © 2026 日和聯合診所
+  </div>
+</footer>
+
+
+<div class="social-rail">
+  <a class="sr-btn sr-line" href="https://lin.ee/ubEEzZv" target="_blank" rel="noopener" aria-label="加入 LINE 好友（耳鼻喉科）" title="加入 LINE 好友（耳鼻喉科）">
+    <svg viewBox="0 0 24 24" fill="#fff" fill-rule="evenodd" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+  </a>
+  <a class="sr-btn sr-fb" href="https://www.facebook.com/profile.php?id=61584338163667" target="_blank" rel="noopener" aria-label="Facebook 粉絲專頁" title="Facebook 粉絲專頁">
+    <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M15.12 5.32H17V2.14A26.11 26.11 0 0 0 14.26 2C11.54 2 9.68 3.66 9.68 6.7v2.62H6.61v3.56h3.07V22h3.68v-9.12h3.06l.46-3.56h-3.52V7.05c0-1.05.28-1.73 1.76-1.73Z"/></svg>
+  </a>
+  <a class="sr-btn sr-ig" href="https://www.instagram.com/dr.jk347/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+    <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.13 1.38C1.35 2.68.94 3.35.63 4.14.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13.67.67 1.34 1.08 2.13 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.31 1.46-.72 2.13-1.38.67-.67 1.08-1.34 1.38-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.31-.79-.72-1.46-1.38-2.13C21.32 1.35 20.65.94 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0z"/><path d="M12 5.84A6.16 6.16 0 1 0 12 18.16 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8z"/><circle cx="18.41" cy="5.59" r="1.44"/></svg>
+  </a>
+  <button class="sr-btn sr-top" id="srTop" aria-label="回到頂部" title="回到頂部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>
+  </button>
+</div>
+
+<script>
+(function(){
+  var t=document.getElementById('srTop'); if(!t) return;
+  function upd(){ (window.pageYOffset||document.documentElement.scrollTop) > window.innerHeight ? t.classList.add('show') : t.classList.remove('show'); }
+  window.addEventListener('scroll', upd, {passive:true});
+  t.addEventListener('click', function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+  upd();
+})();
+</script>
+
+<script>
+(function () {
+  var navToggle = document.getElementById('navToggle');
+  var navMobilePanel = document.getElementById('navMobilePanel');
+  if (!navToggle || !navMobilePanel) return;
+  navToggle.addEventListener('click', function () {
+    navMobilePanel.classList.toggle('open');
+  });
+  navMobilePanel.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () { navMobilePanel.classList.remove('open'); });
+  });
+})();
+</script>
+
+</body>
+</html>
