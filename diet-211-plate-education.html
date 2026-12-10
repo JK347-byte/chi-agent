@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>211 餐盤飲食法｜日和聯合診所</title>
+  <style>
+    html { color-scheme: light; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+      background-color: #F7F7F7;
+      background-image: url('assets/photos/diet-211-veg-bg-pattern.png');
+      background-size: 260px;
+      background-repeat: repeat;
+      color: #2B2117;
+      -webkit-font-smoothing: antialiased;
+    }
+    body::before {
+      content: ''; position: fixed; inset: 0;
+      background: rgba(247,247,247,0.86);
+      pointer-events: none; z-index: 0;
+    }
+    header, .container { position: relative; z-index: 1; }
+
+    header {
+      position: relative; overflow: hidden;
+      background: linear-gradient(150deg, #C2650A 0%, #F2A65A 100%);
+      color: white; text-align: center; padding: 38px 24px 50px;
+    }
+    header::before {
+      content: ''; position: absolute; inset: 0;
+      background-image: url('assets/photos/diet-211-veg-bg-pattern.png');
+      background-size: 220px; opacity: 0.16; mix-blend-mode: soft-light;
+    }
+    header .clinic, header h1, header .sub { position: relative; z-index: 1; }
+    header .clinic { font-size: 11px; letter-spacing: 3px; opacity: 0.75; margin-bottom: 12px; }
+    header h1 { font-size: 23px; font-weight: 900; line-height: 1.35; letter-spacing: 0.5px; }
+    header .sub { font-size: 13px; opacity: 0.85; margin-top: 10px; line-height: 1.6; }
+    .wave-divider {
+      position: absolute; left: 0; bottom: -1px; width: 100%; height: 42px; z-index: 2;
+    }
+
+    .container { max-width: 480px; margin: 0 auto; padding: 22px 16px 60px; }
+
+    .section-title {
+      font-size: 11px; font-weight: 700; color: #B08A5E;
+      letter-spacing: 2px; text-transform: uppercase;
+      margin-bottom: 12px; margin-top: 24px;
+    }
+
+    /* ── 211 餐盤圖 ── */
+    .plate-card {
+      background: white; border-radius: 20px; padding: 20px 20px 22px;
+      box-shadow: 0 2px 12px rgba(194,101,10,0.1);
+    }
+    .plate-photo {
+      width: 100%; border-radius: 16px; display: block; margin-bottom: 16px;
+    }
+    .plate-legend { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+    .pl-row { display: flex; align-items: center; gap: 10px; font-size: 13px; }
+    .pl-dot { width: 14px; height: 14px; border-radius: 4px; flex-shrink: 0; }
+    .pl-dot.veg { background: #6FA86B; }
+    .pl-dot.protein { background: #C2650A; }
+    .pl-dot.carb { background: #E0B15A; }
+    .pl-text strong { font-weight: 800; }
+    .pl-text span { color: #6B5A47; }
+
+    /* ── 份量說明 ── */
+    .pb-cat { font-size: 11px; font-weight: 700; letter-spacing: 1px; color: #B08A5E; margin-bottom: 3px; }
+    .pb-name { font-size: 16px; font-weight: 900; color: #2B2117; margin-bottom: 10px; }
+    .pb-desc { font-size: 13px; color: #6B5A47; line-height: 1.55; }
+
+    /* ── 用油卡 ── */
+    .oilcat-grid { display: flex; flex-direction: column; gap: 12px; }
+    .oilcat-card {
+      background: white; border-radius: 18px; padding: 18px;
+      box-shadow: 0 2px 12px rgba(194,101,10,0.1);
+    }
+    .oilcat-head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .oilcat-badge {
+      font-size: 11px; font-weight: 800; color: white;
+      background: #C2650A; border-radius: 20px; padding: 4px 11px;
+    }
+    .oilcat-badge.low { background: #6FA86B; }
+    .oilcat-title { font-size: 14px; font-weight: 800; color: #2B2117; }
+    .oil-choice-row { display: flex; gap: 10px; }
+    .oil-choice {
+      flex: 1; background: #FFF4E8; border-radius: 14px;
+      padding: 12px; text-align: center;
+    }
+    .oil-choice .oc-icon { font-size: 24px; margin-bottom: 4px; }
+    .oil-choice .oc-name { font-size: 13px; font-weight: 800; color: #2B2117; }
+    .oil-choice .oc-note { font-size: 11px; color: #6B5A47; margin-top: 3px; line-height: 1.4; }
+    .oilcat-desc { font-size: 12px; color: #6B5A47; margin-top: 10px; line-height: 1.6; }
+
+    /* ── 情境 tabs ── */
+    .tab-nav {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(84px, 1fr));
+      gap: 6px; margin-bottom: 14px;
+    }
+    .tab-btn {
+      background: white; border: 2px solid #EDD9BE;
+      border-radius: 12px; padding: 10px 4px;
+      font-size: 11px; font-weight: 700; color: #B08A5E;
+      cursor: pointer; text-align: center;
+      transition: all 0.18s; -webkit-tap-highlight-color: transparent;
+    }
+    .tab-btn .tb-icon { font-size: 18px; display: block; margin-bottom: 4px; }
+    .tab-btn.active { border-color: #C2650A; background: #C2650A; color: white; }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+    .scenario-card {
+      background: white; border-radius: 18px;
+      padding: 18px; box-shadow: 0 2px 12px rgba(194,101,10,0.1);
+    }
+    .scenario-card .sc-head { font-size: 14px; font-weight: 800; color: #2B2117; margin-bottom: 12px; }
+    .scenario-list { display: flex; flex-direction: column; gap: 9px; }
+    .scenario-item { display: flex; align-items: flex-start; gap: 9px; font-size: 13px; color: #3A2E20; line-height: 1.6; }
+    .si-dot {
+      width: 20px; height: 20px; border-radius: 50%; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 11px; font-weight: 800; color: white; margin-top: 1px;
+      background: #C2650A;
+    }
+
+    .tip-bar {
+      background: #FFF4E8; border-left: 4px solid #F2A65A;
+      border-radius: 0 12px 12px 0; padding: 12px 14px;
+      font-size: 13px; color: #9C5208; line-height: 1.65;
+      margin-top: 14px;
+    }
+
+    .limit-card {
+      background: #FBF0E3; border: 1.5px solid #E8CDA0;
+      border-radius: 16px; padding: 16px 18px; margin-top: 10px;
+    }
+    .limit-card .lc-title { font-size: 13px; font-weight: 800; color: #9C6B1F; margin-bottom: 8px; }
+    .limit-card ul { padding-left: 18px; }
+    .limit-card li { font-size: 13px; color: #6B5225; line-height: 1.7; }
+
+    .cta-card {
+      background: linear-gradient(150deg, #C2650A, #F2A65A);
+      border-radius: 20px; padding: 22px 20px;
+      text-align: center; color: white; margin-top: 20px;
+    }
+    .cta-card h3 { font-size: 15px; font-weight: 800; margin-bottom: 6px; }
+    .cta-card p  { font-size: 13px; opacity: 0.88; margin-bottom: 10px; line-height: 1.65; }
+    .cta-note {
+      background: rgba(255,255,255,0.16); border-radius: 12px;
+      padding: 10px 12px; font-size: 12px; line-height: 1.6;
+      margin-bottom: 14px; text-align: left;
+    }
+    .cta-phone {
+      display: block; background: white; color: #C2650A;
+      font-size: 16px; font-weight: 900; border-radius: 12px;
+      padding: 13px; text-decoration: none; letter-spacing: 0.5px;
+    }
+
+    footer {
+      text-align: center; font-size: 11px;
+      color: #C2A880; margin-top: 32px; line-height: 2.2;
+    }
+  </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QVDC8S9N38"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QVDC8S9N38');
+</script>
+</head>
+
+<body>
+
+<header>
+  <div class="clinic">日 和 聯 合 診 所</div>
+  <h1>211 餐盤飲食法<br>基礎原則一次搞懂</h1>
+  <div class="sub">不用算熱量、不用秤重<br>看份量就能自己抓均衡</div>
+  <svg class="wave-divider" viewBox="0 0 480 42" preserveAspectRatio="none">
+    <path d="M0,20 C120,45 360,0 480,22 L480,42 L0,42 Z" fill="#F7F7F7"></path>
+  </svg>
+</header>
+
+<div class="container">
+
+  <!-- ── 211 餐盤 ── -->
+  <div class="section-title">第一個觀念 · 211 餐盤是什麼？</div>
+  <div class="plate-card">
+    <img class="plate-photo" src="assets/photos/diet-211-plate.png" alt="211 餐盤示意：一半蔬菜、四分之一蛋白質、四分之一全穀雜糧">
+    <div class="plate-legend">
+      <div class="pl-row">
+        <div class="pl-dot veg"></div>
+        <div class="pl-text"><strong>一半蔬菜</strong> <span>— 各種顏色都吃，纖維足夠才有飽足感</span></div>
+      </div>
+      <div class="pl-row">
+        <div class="pl-dot protein"></div>
+        <div class="pl-text"><strong>四分之一蛋白質</strong> <span>— 肉、魚、蛋、豆製品擇一</span></div>
+      </div>
+      <div class="pl-row">
+        <div class="pl-dot carb"></div>
+        <div class="pl-text"><strong>四分之一全榖雜糧</strong> <span>— 飯、麵、地瓜等主食</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 蛋白質：雙手掌 ── -->
+  <div class="section-title">第二個觀念 · 蛋白質的攝取（雙手掌的規則）</div>
+  <div class="plate-card">
+    <img class="plate-photo" style="max-width:240px; margin:0 auto 16px; display:block;" src="assets/photos/diet-211-palms-protein.png" alt="雙手掌裝滿肉、蛋、魚、豆類，示意一天的蛋白質攝取量">
+    <div class="pb-cat" style="text-align:center;">一天的蛋白質攝取量</div>
+    <div class="pb-name" style="text-align:center;">裝滿雙手掌（含厚度）</div>
+    <div class="pb-desc">把肉、魚、蛋、豆製品等蛋白質食物疊起來，大概裝滿你自己的雙手掌——注意是立體的份量，不只是攤平的面積，就是一天建議攝取的蛋白質總量。簡單抓這個感覺就好。</div>
+  </div>
+
+  <!-- ── 油脂選擇 ── -->
+  <div class="section-title">第三個觀念 · 油脂的食用選擇</div>
+  <div class="oilcat-grid">
+    <div class="oilcat-card">
+      <div class="oilcat-head">
+        <span class="oilcat-badge">高溫烹調／烹炒</span>
+      </div>
+      <div class="oil-choice-row">
+        <div class="oil-choice">
+          <div class="oc-icon">🫙</div>
+          <div class="oc-name">苦茶油</div>
+          <div class="oc-note">耐高溫，味道較重，看個人喜好選擇</div>
+        </div>
+        <div class="oil-choice">
+          <div class="oc-icon">🥑</div>
+          <div class="oc-name">酪梨油</div>
+          <div class="oc-note">耐高溫，味道清爽</div>
+        </div>
+      </div>
+      <div class="oilcat-desc">兩種擇一常備即可，拿來快炒、煎煮等需要高溫的料理</div>
+    </div>
+
+    <div class="oilcat-card">
+      <div class="oilcat-head">
+        <span class="oilcat-badge low">低溫烹調／涼拌</span>
+      </div>
+      <div class="oil-choice-row">
+        <div class="oil-choice" style="flex:0 1 50%; margin: 0 auto;">
+          <div class="oc-icon">🫒</div>
+          <div class="oc-name">初榨橄欖油</div>
+          <div class="oc-note">不適合高溫久煮</div>
+        </div>
+      </div>
+      <div class="oilcat-desc">用在水炒（少油快速拌炒）、生菜沙拉調味等不需要高溫的料理</div>
+    </div>
+  </div>
+
+  <!-- ── 常見情境 ── -->
+  <div class="section-title">常見情境 · 外食也能套用 211</div>
+  <div class="tab-nav">
+    <button class="tab-btn active" onclick="switchTab('bento')">
+      <span class="tb-icon">🍱</span>便當／自助餐
+    </button>
+    <button class="tab-btn" onclick="switchTab('conv')">
+      <span class="tb-icon">🏪</span>超商／早餐店
+    </button>
+    <button class="tab-btn" onclick="switchTab('party')">
+      <span class="tb-icon">🍲</span>聚餐／熱炒
+    </button>
+    <button class="tab-btn" onclick="switchTab('drink')">
+      <span class="tb-icon">🧋</span>手搖飲料
+    </button>
+    <button class="tab-btn" onclick="switchTab('hotpot')">
+      <span class="tb-icon">🫕</span>吃到飽／火鍋
+    </button>
+  </div>
+
+  <div class="tab-panel active" id="tab-bento">
+    <div class="scenario-card">
+      <div class="sc-head">🍱 便當／自助餐怎麼夾</div>
+      <div class="scenario-list">
+        <div class="scenario-item"><div class="si-dot">1</div>蔬菜夾兩種以上，裝滿半個便當盒</div>
+        <div class="scenario-item"><div class="si-dot">2</div>主菜選一掌心大小的瘦肉或魚，避免裹粉油炸</div>
+        <div class="scenario-item"><div class="si-dot">3</div>飯只裝半盒，若有選擇可换一半地瓜或糙米</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-panel" id="tab-conv">
+    <div class="scenario-card">
+      <div class="sc-head">🏪 超商／早餐店怎麼配</div>
+      <div class="scenario-list">
+        <div class="scenario-item"><div class="si-dot">1</div>三明治、蛋餅配一份無糖豆漿或茶葉蛋補蛋白質</div>
+        <div class="scenario-item"><div class="si-dot">2</div>額外加一份生菜沙拉或關東煮蔬菜類，補纖維</div>
+        <div class="scenario-item"><div class="si-dot">3</div>含糖飲料換成無糖豆漿、鮮奶或白開水</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-panel" id="tab-party">
+    <div class="scenario-card">
+      <div class="sc-head">🍲 聚餐／熱炒怎麼挑</div>
+      <div class="scenario-list">
+        <div class="scenario-item"><div class="si-dot">1</div>先夾燙青菜、湯類的蔬菜，把蔬菜那一半先吃夠</div>
+        <div class="scenario-item"><div class="si-dot">2</div>蛋白質選清蒸、川燙、烤的料理，少選裹粉油炸、勾芡</div>
+        <div class="scenario-item"><div class="si-dot">3</div>白飯、炒麵、炒飯等主食份量抓一掌心，吃到七八分飽就停</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-panel" id="tab-drink">
+    <div class="scenario-card">
+      <div class="sc-head">🧋 手搖飲料怎麼喝</div>
+      <div class="scenario-list">
+        <div class="scenario-item"><div class="si-dot">1</div>盡量選「無糖」，真的想要甜味就先從「微糖」開始</div>
+        <div class="scenario-item"><div class="si-dot">2</div>加了珍珠、布丁、芋圓等配料，等於多吃了一份澱粉，正餐飯量要跟著減少</div>
+        <div class="scenario-item"><div class="si-dot">3</div>一天最多一杯，當作偶爾的「加減吃」，不是天天習慣</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-panel" id="tab-hotpot">
+    <div class="scenario-card">
+      <div class="sc-head">🫕 吃到飽／火鍋怎麼吃</div>
+      <div class="scenario-list">
+        <div class="scenario-item"><div class="si-dot">1</div>先夾滿一盤蔬菜，入鍋前先吃完一輪蔬菜</div>
+        <div class="scenario-item"><div class="si-dot">2</div>肉盤選瘦肉、海鮮，沾醬用蒜末蔥花取代沙茶醬，減少額外油脂</div>
+        <div class="scenario-item"><div class="si-dot">3</div>湯底選清湯類，避免麻辣或奶油濃湯，鈉與油脂負擔較低</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tip-bar">
+    💡 <strong>均衡飲食的大觀念</strong>：211 餐盤是一個「先求有、再求好」的起點——先把蔬菜吃夠、蛋白質吃對份量、澱粉不過量，身體就會先往對的方向調整，之後再依自己的情況微調。
+  </div>
+
+  <!-- ── 沒有談到的部分 ── -->
+  <div class="limit-card">
+    <div class="lc-title">⚠️ 這份衛教沒有涵蓋的部分</div>
+    <ul>
+      <li>特殊疾病的飲食限制（例如洗腎、肝病、痛風急性期等）</li>
+      <li>個人化的每日熱量與營養素需求計算</li>
+      <li>藥物與食物的交互作用</li>
+    </ul>
+  </div>
+
+  <!-- ── CTA ── -->
+  <div class="cta-card">
+    <h3>🧑‍⚕️ 還有疑問？歡迎洽營養師</h3>
+    <div class="cta-note">📸 小提醒：平常可以拍照紀錄自己吃的食物，回診或諮詢時給營養師看，會更快抓到適合你的調整方向</div>
+    <p>以上是基本原則，實際份量與選擇<br>仍要依每個人的身體狀況調整</p>
+    <a class="cta-phone" href="tel:066520182">📞 06-6520182 預約營養諮詢</a>
+  </div>
+
+  <footer>
+    日和聯合診所｜耳鼻喉科・中醫科<br>
+    台南市鹽水區<br>
+    本衛教內容僅供參考，實際飲食調整請依營養師／醫師建議為準
+  </footer>
+
+</div>
+
+<script>
+  function switchTab(id) {
+    document.querySelectorAll('.tab-panel').forEach(function(p) { p.classList.remove('active'); });
+    document.querySelectorAll('.tab-btn').forEach(function(b) { b.classList.remove('active'); });
+    document.getElementById('tab-' + id).classList.add('active');
+    event.currentTarget.classList.add('active');
+  }
+</script>
+</body>
+</html>

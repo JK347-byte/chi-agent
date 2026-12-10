@@ -12,6 +12,8 @@ care-tracker/*.json
 # 允許015衛教文章的圖片素材（臨床徵象標註圖等）
 !notes/images/*.png
 !notes/images/*.jpg
+# 允許211餐盤衛教頁的插畫素材
+!assets/photos/diet-211-*.png
 .playwright-mcp/
 __pycache__/
 *.pyc
