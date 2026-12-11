@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>喉嚨卡卡、一直清喉嚨，是胃酸逆流嗎？先問自己一個問題，答案不一樣，該吃的藥也不一樣｜日和聯合診所</title>
+  <meta name="description" content="喉嚨卡卡不一定是胃酸。先問自己有沒有胸口灼熱、酸水往上湧，沒有的話吃胃藥很可能不會好。整理胃食道逆流、喉嚨症狀與咽喉逆流的差別、胃藥為什麼只管得到三個原因裡的一個、耳鼻喉科門診會先排除什麼、胃藥與海藻酸鈉吃的時機剛好相反，以及今天就能開始的七件生活調整。">
+  <meta property="og:title" content="喉嚨卡卡、一直清喉嚨，是胃酸逆流嗎？先問自己一個問題，答案不一樣，該吃的藥也不一樣｜日和聯合診所">
+  <meta property="og:description" content="喉嚨卡卡不一定是胃酸。先問自己有沒有胸口灼熱、酸水往上湧，沒有的話吃胃藥很可能不會好。整理胃食道逆流、喉嚨症狀與咽喉逆流的差別、胃藥為什麼只管得到三個原因裡的一個、耳鼻喉科門診會先排除什麼、胃藥與海藻酸鈉吃的時機剛好相反，以及今天就能開始的七件生活調整。">
+  <meta property="og:type" content="article">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --sage: #7a8c5c;
+      --sage-dark: #5a6e38;
+      --gold: #c8a830;
+      --olive: #2e3318;
+      --cream: #faf8f0;
+      --text: #2d3748;
+      --muted: #718096;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: white;
+      line-height: 1.8;
+    }
+
+    nav {
+      position: sticky; top: 0; background: white;
+      border-bottom: 1px solid #e2e8f0; z-index: 100;
+      padding: 0 24px; display: flex; align-items: center;
+      justify-content: space-between; height: 56px;
+    }
+    .nav-logo { font-size: 16px; font-weight: 700; color: #5a6e38; }
+    .nav-links { display: flex; gap: 24px; }
+    .nav-links a { font-size: 14px; color: var(--muted); text-decoration: none; }
+    .nav-links a:hover { color: var(--sage-dark); }
+    .nav-links a.active { color: var(--sage-dark); font-weight: 700; }
+    .nav-right { display: flex; align-items: center; gap: 20px; }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+      color: var(--text);
+      padding: 4px;
+    }
+
+    .nav-mobile-panel {
+      display: none;
+      flex-direction: column;
+      gap: 2px;
+      position: absolute;
+      top: 56px;
+      left: 0;
+      right: 0;
+      background: white;
+      border-bottom: 1px solid #e2e8f0;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      padding: 16px 24px 20px;
+      z-index: 99;
+    }
+    .nav-mobile-panel.open { display: flex; }
+    .nav-mobile-panel a {
+      font-size: 15px;
+      color: var(--text);
+      text-decoration: none;
+      padding: 10px 4px;
+      border-bottom: 1px solid #f0f4f8;
+    }
+    .nav-mobile-panel a:last-child { border-bottom: none; }
+    .nav-mobile-panel a.active { color: var(--sage-dark); font-weight: 700; }
+
+    @media (max-width: 700px) {
+      .nav-links { display: none; }
+      .nav-toggle { display: block; }
+    }
+
+    .article-header {
+      background: var(--cream);
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+    .article-tag {
+      display: inline-block;
+      background: rgba(122,140,92,0.15);
+      color: var(--sage-dark);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 12px;
+      letter-spacing: 1px;
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+    .article-header h1 {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--olive);
+      line-height: 1.5;
+      margin-bottom: 14px;
+    }
+    .article-meta {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .article-meta strong { color: var(--sage-dark); }
+
+    .container { max-width: 680px; margin: 0 auto; padding: 32px 20px 60px; }
+
+    /* 內容目錄 */
+    .toc-box {
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin-bottom: 28px;
+    }
+    .toc-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--olive);
+      margin-bottom: 10px;
+    }
+    .toc-list { list-style: none; }
+    .toc-list li { counter-increment: toc-counter; margin-bottom: 6px; font-size: 14px; }
+    .toc-list { counter-reset: toc-counter; }
+    .toc-list li a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .toc-list li a:hover { color: var(--sage-dark); }
+    .toc-list li a::before {
+      content: counter(toc-counter) "　";
+      color: var(--sage-dark);
+      font-weight: 700;
+    }
+
+    /* TL;DR / 直接答案區塊 — GEO關鍵：前200字內給具體結論 */
+    .tldr-box {
+      background: rgba(200,168,48,0.08);
+      border-left: 3px solid var(--gold);
+      border-radius: 4px;
+      padding: 18px 20px;
+      margin-bottom: 32px;
+      font-size: 15px;
+      color: var(--text);
+    }
+    .tldr-box ul { margin: 10px 0 10px 20px; }
+    .tldr-box li { margin-bottom: 4px; }
+    .article-body h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--olive);
+      margin: 36px 0 14px;
+      padding-top: 4px;
+      border-top: 2px solid #f0f0e8;
+      padding-top: 20px;
+    }
+    .article-body h2:first-child { border-top: none; padding-top: 0; margin-top: 0; }
+    .article-body p {
+      font-size: 15px;
+      color: var(--text);
+      margin-bottom: 14px;
+    }
+
+    /* H2下方的重點提醒色塊 */
+    .highlight-box {
+      background: rgba(122,140,92,0.08);
+      border-left: 3px solid var(--sage-dark);
+      border-radius: 4px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+    .highlight-box .highlight-icon { font-size: 15px; line-height: 1.6; }
+    .highlight-box .highlight-text {
+      font-size: 14px;
+      color: var(--sage-dark);
+      font-weight: 600;
+      line-height: 1.6;
+    }
+
+    /* 圖表／標註圖片容器（Stage 2 選用）— 兩種並列元件，用哪種見下方HTML範例註解 */
+    .chart-box {
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 16px 12px 12px;
+      margin-bottom: 18px;
+      overflow-x: auto;
+    }
+    .chart-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--olive);
+      margin-bottom: 8px;
+      padding: 0 6px;
+    }
+    .chart-box svg { display: block; min-width: 520px; width: 100%; height: auto; }
+    .chart-note {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 6px;
+      padding: 0 6px;
+    }
+    /* 方案A：真實/AI生成照片＋SVG標籤疊加，用在.chart-box內，viewBox比照圖片再加左側標籤欄寬度 */
+    .annotated-img svg { min-width: 560px; }
+
+    /* 資料表格元件（2026-09-16 新增）— 比較表／判斷表通用 */
+    .data-table-box { margin-bottom: 20px; }
+    .data-table-cap {
+      background: var(--cream);
+      border: 1px solid #e2e8f0;
+      border-bottom: none;
+      border-radius: 8px 8px 0 0;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--olive);
+      text-align: center;
+    }
+    .data-table-wrap { overflow-x: auto; border-radius: 0 0 8px 8px; }
+    .data-table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
+    .data-table thead th {
+      background: var(--sage-dark);
+      color: #fff;
+      font-weight: 700;
+      text-align: left;
+      padding: 11px 13px;
+      font-size: 13.5px;
+    }
+    .data-table th.rowhead, .data-table td.rowhead {
+      font-weight: 700;
+      color: var(--olive);
+      background: rgba(122,140,92,0.07);
+      white-space: nowrap;
+    }
+    .data-table td {
+      padding: 11px 13px;
+      border-bottom: 1px solid #e8eadf;
+      color: var(--text);
+      vertical-align: top;
+      line-height: 1.7;
+    }
+    .data-table tbody tr:nth-child(even) td { background: rgba(122,140,92,0.035); }
+    .data-table tbody tr:last-child td { border-bottom: none; }
+    /* 需要特別強調的那一列（一張表最多用一次）
+       只用底色區分，不加任何額外框線——框線不一致會干擾閱讀 */
+    .data-table tr.row-emphasis td {
+      background: rgba(200,168,48,0.13) !important;
+    }
+    .data-table-note { font-size: 11px; color: var(--muted); margin-top: 6px; padding: 0 2px; }
+
+    /* 參考文獻清單（2026-09-16 改版）— 編號、可點標題、DOI 獨立一行 */
+    .ref-list { margin: 8px 0 0 0; padding-left: 20px; }
+    .ref-list li { margin-bottom: 12px; line-height: 1.75; }
+    .ref-list a { color: var(--sage-dark); }
+    .ref-doi { display: block; font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+    /* FAQ 區塊 — Q&A格式利於AI引擎抓取 */
+    .faq-section {
+      margin-top: 40px;
+      padding-top: 28px;
+      border-top: 2px solid #f0f0e8;
+    }
+    .faq-section h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--olive);
+      margin-bottom: 18px;
+    }
+    .faq-item { margin-bottom: 18px; }
+    .faq-q {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--sage-dark);
+      margin-bottom: 6px;
+    }
+    .faq-a {
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    /* 結論區塊 — 跟內文H2段落明顯區隔，四邊框+底色，文字簡潔 */
+    .conclusion-box {
+      background: rgba(200,168,48,0.08);
+      border: 1px solid var(--gold);
+      border-radius: 8px;
+      padding: 24px 24px 22px;
+      margin-top: 40px;
+    }
+    .conclusion-box h2 {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--olive);
+      margin-bottom: 14px;
+      border-top: none;
+      padding-top: 0;
+    }
+    .conclusion-box ul { margin: 0 0 14px 20px; }
+    .conclusion-box li {
+      font-size: 15px;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .conclusion-cta {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--sage-dark);
+    }
+
+    /* 出處/文獻來源 */
+    .sources {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid #f0f0e8;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .sources-label { font-weight: 700; color: var(--sage-dark); margin-bottom: 6px; }
+
+    footer {
+      background: #1a365d;
+      color: rgba(255,255,255,0.6);
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+    footer strong { color: white; }
+
+    /* 導覽列手機版（因加入「衛教」為 6 項） */
+    @media (max-width:640px){
+      nav { padding: 0 14px; }
+      .nav-logo { font-size: 14px; }
+      .nav-links { gap: 12px; }
+      .nav-links a { font-size: 12.5px; }
+    }
+
+    /* 延伸閱讀（條列式） */
+    .related-box { margin-top: 36px; padding-top: 22px; border-top: 2px solid #f0f0e8; }
+    .related-box h3 { font-size: 18px; font-weight: 800; color: var(--olive); margin-bottom: 12px; }
+    .related-list { margin: 0; padding-left: 20px; }
+    .related-list li { font-size: 15px; line-height: 1.75; margin-bottom: 10px; }
+    .related-list a { color: var(--sage-dark); text-decoration: none; font-weight: 600; }
+    .related-list a:hover { text-decoration: underline; }
+
+    /* 文末作者欄 */
+    .author-box { display:flex; gap:22px; align-items:center; background:var(--cream); border-left:3px solid var(--gold); border-radius:10px; padding:22px 24px; margin-top:36px; }
+    .author-photo { width:168px; height:168px; border-radius:10px; object-fit:cover; flex-shrink:0; }
+    .author-label { font-size:12px; font-weight:700; color:var(--gold); letter-spacing:1.5px; margin-bottom:5px; }
+    .author-name { font-size:21px; font-weight:800; color:var(--olive); margin-bottom:8px; }
+    .author-role { font-size:14px; color:var(--text); line-height:1.8; margin-bottom:10px; }
+    .author-link { font-size:14px; font-weight:700; color:var(--sage-dark); text-decoration:none; }
+    .author-link:hover { text-decoration:underline; }
+    @media (max-width:560px){
+      .author-box{ flex-direction:column; align-items:center; text-align:center; gap:16px; }
+      .author-photo{ width:210px; height:210px; }
+    }
+
+    /* 四欄頁尾 */
+    footer { background:#1a365d; color:rgba(255,255,255,0.62); padding:44px 24px 24px; font-size:13px; line-height:1.9; text-align:left; }
+    .foot-grid { max-width:900px; margin:0 auto; display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:30px; }
+    .foot-brand { font-size:17px; font-weight:800; color:#fff; margin-bottom:10px; }
+    .foot-rule { width:40px; height:2px; background:#c8a830; border-radius:2px; margin-bottom:14px; }
+    .foot-col h4 { font-size:13px; font-weight:700; color:#c8a830; margin-bottom:12px; letter-spacing:.5px; }
+    .foot-col a { display:block; color:rgba(255,255,255,0.68); text-decoration:none; margin-bottom:8px; }
+    .foot-col a:hover { color:#fff; }
+    .foot-bottom { max-width:900px; margin:30px auto 0; padding-top:18px; border-top:1px solid rgba(255,255,255,0.14); font-size:12px; color:rgba(255,255,255,0.45); line-height:1.8; }
+    @media (max-width:760px){ .foot-grid{ grid-template-columns:1fr 1fr; gap:24px; } }
+    @media (max-width:440px){ .foot-grid{ grid-template-columns:1fr; } }
+
+    /* ── 右側固定社群列（2026-09-16）── */
+    .social-rail { position:fixed; right:16px; top:50%; transform:translateY(-50%); display:flex; flex-direction:column; gap:10px; z-index:200; }
+    .sr-btn { width:48px; height:48px; border-radius:50%; display:flex; align-items:center; justify-content:center; box-shadow:0 2px 8px rgba(0,0,0,.12); transition:transform .15s, box-shadow .15s, opacity .18s; border:none; padding:0; cursor:pointer; text-decoration:none; opacity:.5; }
+    .sr-btn:hover { transform:translateY(-2px); box-shadow:0 5px 16px rgba(0,0,0,.26); opacity:1; }
+    .sr-btn svg { width:26px; height:26px; display:block; }
+    .sr-line { background:#06C755; }
+    .sr-fb   { background:#1877F2; }
+    .sr-ig   { background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF,#515BD4); }
+    .sr-top  { background:rgba(46,51,24,.78); opacity:0; pointer-events:none; transition:opacity .25s; }
+    .sr-top.show { opacity:.5; }
+    .sr-top.show { pointer-events:auto; }
+    @media (max-width:760px){
+      .social-rail { right:10px; top:auto; bottom:16px; transform:none; gap:8px; }
+      .sr-btn { width:40px; height:40px; box-shadow:0 2px 8px rgba(0,0,0,.22); }
+      .sr-btn svg { width:21px; height:21px; }
+    }
+    /* 內文列點縮排與表格次要小字（2026-11-13 補入範本） */
+    .article-body ul { margin: 6px 0 16px 22px; }
+    .article-body li { margin-bottom: 6px; line-height: 1.8; }
+    .data-table-note { margin-bottom: 18px; }
+    .data-table .sub { display: block; font-size: 12px; color: var(--muted); margin-top: 3px; line-height: 1.5; }
+
+    .redflag-box {
+      background: #fff5f5;
+      border: 2px solid #e05252;
+      border-radius: 10px;
+      padding: 18px 22px;
+      margin: 22px 0 8px;
+    }
+    .redflag-title {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: #b32020;
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+    .redflag-box ul { margin: 0 0 10px 20px; }
+    .redflag-box li {
+      font-size: 15px;
+      line-height: 1.85;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .redflag-note {
+      font-size: 13.5px;
+      line-height: 1.8;
+      color: #8a3a3a;
+      border-top: 1px dashed #f0b8b8;
+      padding-top: 10px;
+    }
+  </style>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QVDC8S9N38"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QVDC8S9N38');
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">日和聯合診所</div>
+  <div class="nav-right">
+    <div class="nav-links">
+      <a href="../clinic-website/index.html#doctors">醫師</a>
+      <a href="../clinic-website/index.html#services">服務</a>
+      <a href="../clinic-website/index.html#hours">時間</a>
+      <a href="../clinic-website/index.html#contact">聯絡</a>
+      <a href="../education.html">衛教</a>
+      <a href="../medical-notes.html" class="active">筆記</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="開啟選單">☰</button>
+  </div>
+</nav>
+
+<div class="nav-mobile-panel" id="navMobilePanel">
+  <a href="../clinic-website/index.html#doctors">醫師</a>
+  <a href="../clinic-website/index.html#services">服務</a>
+  <a href="../clinic-website/index.html#hours">時間</a>
+  <a href="../clinic-website/index.html#contact">聯絡</a>
+  <a href="../education.html">衛教</a>
+  <a href="../medical-notes.html" class="active">筆記</a>
+</div>
+
+<div class="article-header">
+  <div class="article-tag">喉科</div>
+  <h1>喉嚨卡卡、一直清喉嚨，是胃酸逆流嗎？先問自己一個問題，答案不一樣，該吃的藥也不一樣</h1>
+  <div class="article-meta">詹士奇醫師撰文 · <strong>2026-12-11 最後更新</strong></div>
+</div>
+
+<div class="container">
+
+  <div class="toc-box">
+    <div class="toc-header"><span>📑</span><span>內容目錄</span></div>
+    <ol class="toc-list">
+      <li><a href="#sec-1">先問自己這一題：除了喉嚨，有沒有胸口灼熱或酸水往上湧？</a></li>
+      <li><a href="#sec-2">三個名字常被混在一起：胃食道逆流、喉嚨症狀、咽喉逆流</a></li>
+      <li><a href="#sec-3">為什麼吃胃藥常常沒用？原因有三個，胃藥只管得到一個</a></li>
+      <li><a href="#sec-4">耳鼻喉科門診會先做什麼：先把不是逆流的原因排掉</a></li>
+      <li><a href="#sec-5">藥怎麼選、怎麼吃：胃藥、蓋一層膠的藥，還有不是胃藥的那一種</a></li>
+      <li><a href="#sec-6">這七件事今天就能開始，不用等回診</a></li>
+      <li><a href="#sec-concl">結論：如果你是那個吃胃藥一直沒好的人</a></li>
+      <li><a href="#sec-faq">常見問題</a></li>
+    </ol>
+  </div>
+
+  <div class="tldr-box">
+    <ul>
+      <li><strong>先問自己：除了喉嚨，有沒有胸口灼熱、酸水往上湧？</strong>沒有的話，吃胃藥很可能不會好。</li>
+      <li>這不是藥開得不夠強，也不是你吃得不夠久，是一開始就猜錯了原因。</li>
+      <li>喉嚨不舒服的原因有三個，胃酸只是其中一個。有些人根本沒有逆流，是喉嚨本身太敏感。</li>
+      <li>鼻涕倒流、過敏性鼻炎、鼻竇炎加起來比胃酸還常見，耳鼻喉科會先把這些排掉再談逆流。</li>
+      <li>有一組情況不要等，直接就醫，下面那個紅框就是。</li>
+      <li>不管哪一種，今天就能開始做的事都在最後那張表。吃藥兩到三個月沒好，回診，不要自己一直吃下去。</li>
+    </ul>
+  </div>
+
+  <div class="redflag-box">
+    <div class="redflag-title">🚨 有這些情況，這週就去看醫生，不要再等</div>
+    <ul>
+      <li>吞東西真的會卡住、下不去，或吞的時候會痛</li>
+      <li>體重莫名其妙一直掉，沒有刻意減重</li>
+      <li>吐出來的東西像咖啡渣，或大便變成黑色柏油狀</li>
+      <li>聲音沙啞超過三個星期都沒有好轉</li>
+      <li>脖子摸到硬硬的腫塊，或家裡有人得過食道癌、胃癌</li>
+    </ul>
+    <div class="redflag-note">這幾項跟「喉嚨卡卡」不是同一件事，它們需要照胃鏡確認。先吃胃藥觀察會拖到時間。</div>
+  </div>
+
+  <div class="article-body">
+
+    <p>喉嚨卡卡不一定是胃酸。</p>
+    <p>先問自己一件事：除了喉嚨，有沒有胸口灼熱、酸水往上湧？如果沒有，那你吃胃藥很可能不會好。</p>
+    <p>這句話值得你花幾分鐘讀下去，因為門診很多人是這樣的：吃了兩三個月胃藥，喉嚨還是卡，然後被加藥、換藥、再吃三個月。</p>
+    <p>問題通常不在藥不夠強或吃得不夠久，而在一開始就猜錯了原因。</p>
+
+    <h2 id="sec-1">先問自己這一題：除了喉嚨，有沒有胸口灼熱或酸水往上湧？</h2>
+
+    <div class="highlight-box">
+      <span class="highlight-icon">💡</span>
+      <span class="highlight-text">這一題不需要任何檢查，自己就能回答，而且它決定你接下來該走哪一條路。</span>
+    </div>
+
+    <p>胸口灼熱就是一般說的火燒心，從胸骨後面往上燒的那種熱熱痛痛。酸水往上湧則是嘴裡突然嘗到酸或苦。</p>
+    <p>這兩個是胃食道逆流的典型症狀。喉嚨的症狀不是。</p>
+
+    <div class="chart-box">
+      <div class="chart-title">圖一｜先回答這一題，再決定下一步</div>
+      <svg viewBox="0 0 700 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="自我檢查流程圖：有喉嚨症狀時先問有沒有合併胸口灼熱或酸水往上湧，有與沒有分成兩條不同的路">
+        <rect x="130" y="12" width="440" height="40" rx="6" fill="#5f6f45"/>
+        <text x="350" y="37" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">喉嚨卡卡、一直清喉嚨、聲音沙啞、老覺得有痰</text>
+        <path d="M350 52 L350 74" stroke="#9aa184" stroke-width="2"/>
+        <polygon points="350,82 345,72 355,72" fill="#9aa184"/>
+        <rect x="100" y="86" width="500" height="44" rx="6" fill="rgba(200,168,48,0.18)" stroke="#a88a1e" stroke-width="1.6"/>
+        <text x="350" y="113" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5737">除了喉嚨，有沒有胸口灼熱或酸水往上湧？</text>
+        <path d="M350 130 L350 150 M180 150 L520 150 M180 150 L180 172 M520 150 L520 172" stroke="#9aa184" stroke-width="2" fill="none"/>
+        <polygon points="180,180 175,170 185,170" fill="#9aa184"/>
+        <polygon points="520,180 515,170 525,170" fill="#9aa184"/>
+        <text x="180" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5737">有</text>
+        <text x="520" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5737">沒有</text>
+        <rect x="40" y="186" width="280" height="110" rx="6" fill="rgba(122,140,92,0.12)" stroke="#9aa184"/>
+        <text x="180" y="212" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5737">比較可能跟胃酸有關</text>
+        <text x="180" y="238" text-anchor="middle" font-size="11.5" fill="#333">先調整生活，再加上藥</text>
+        <text x="180" y="260" text-anchor="middle" font-size="11.5" fill="#333">吃兩到三個月</text>
+        <text x="180" y="282" text-anchor="middle" font-size="11.5" fill="#333">時間到一定要回診看效果</text>
+        <rect x="380" y="186" width="280" height="110" rx="6" fill="rgba(122,140,92,0.12)" stroke="#9aa184"/>
+        <text x="520" y="212" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5737">胃酸造成的機會不高</text>
+        <text x="520" y="238" text-anchor="middle" font-size="11.5" fill="#333">別自己一直吃胃藥</text>
+        <text x="520" y="260" text-anchor="middle" font-size="11.5" fill="#333">生活調整照做</text>
+        <text x="520" y="282" text-anchor="middle" font-size="11.5" fill="#333">請醫師找其他原因</text>
+        <text x="350" y="320" text-anchor="middle" font-size="11" fill="#6b7280">兩條路都要做生活調整，差別在要不要把胃藥當主角</text>
+      </svg>
+      <div class="chart-note">依 2026 年美國 San Diego 共識的分流原則簡化繪製。這是決定方向的第一步，不是診斷。</div>
+    </div>
+
+    <p>再對照兩件事。第一件是頻率，國際共識的門檻是<strong>每週至少兩次、持續八週以上</strong>。</p>
+    <p>偶爾一兩天不舒服，多半跟感冒、說太多話或空氣乾有關，不必急著想到胃酸。</p>
+    <p>第二件是卡的感覺哪一種：<strong>吃東西真的卡住、下不去</strong>，還是<strong>不吃東西也覺得有東西</strong>？</p>
+    <p>後者醫學上叫喉球感，是喉嚨的感覺問題，不一定有東西真的卡在那裡。前者是吞嚥困難，那一項在上面的紅框裡，要盡快檢查。</p>
+
+    <h2 id="sec-2">三個名字常被混在一起：胃食道逆流、喉嚨症狀、咽喉逆流</h2>
+
+    <p>這幾個名字常被混著用。先分開，後面才講得通。</p>
+    <p><strong>胃食道逆流</strong>講的是胃裡的東西往上跑到食道，典型症狀就是前面那兩個：胸口灼熱、酸水往上湧。</p>
+    <p><strong>喉嚨症狀</strong>是一組症狀的集合名稱。它只說你哪裡不舒服，沒有說原因。</p>
+    <p>2026 年的國際共識把它收斂成五項：咳嗽、聲音改變、一直清喉嚨、覺得喉嚨有痰、喉嚨痛。</p>
+    <p>你最在意的「喉嚨像卡了一顆東西」反而不在這五項裡，專家投票時它只拿到七成五的同意度。</p>
+    <p><strong>咽喉逆流</strong>才是「喉嚨症狀確實是逆流造成的」那一種。</p>
+    <p>它要同時成立兩件事：你有上面那組喉嚨症狀，而且檢查真的驗得到逆流。</p>
+    <p>差別就在這裡：前面兩個你自己感覺得到，第三個要有證據。門診最常出錯的，就是把第二個直接當成第三個。</p>
+    <p>有胃食道逆流的人常會有喉嚨症狀，這是真的。台灣一份五百多人的研究裡，一半的人喉嚨卡卡，四成一直清喉嚨。</p>
+    <p>但反過來問就不是這樣了。</p>
+    <p>國內一家醫學中心的初步統計是，只有喉嚨症狀、沒有火燒心的人裡，約<strong>七成</strong>測不到明顯逆流。這份資料還沒正式發表，但有一個正式的試驗指向同一件事。</p>
+    <p>英國找了 346 位喉嚨長期不舒服的人，一半吃強效胃藥、一半吃安慰劑，吃四個月。兩組改善幅度一樣，吃真藥那組還略差一點。</p>
+    <p>如果這群人多數真的是胃酸造成的，不應該是這個結果。</p>
+
+    <h2 id="sec-3">為什麼吃胃藥常常沒用？原因有三個，胃藥只管得到一個</h2>
+
+    <div class="highlight-box">
+      <span class="highlight-icon">💡</span>
+      <span class="highlight-text">胃藥做的事是「讓胃少分泌胃酸」。下面三個原因裡，它只動得到第一個裡面的酸。</span>
+    </div>
+
+    <div class="chart-box">
+      <div class="chart-title">圖二｜喉嚨症狀的三個原因，胃藥只管得到一個</div>
+      <svg viewBox="0 0 700 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="喉嚨症狀的三個原因：跑上來的東西直接刺激、神經反射、喉嚨本身太敏感，胃藥只減少其中的胃酸">
+        <rect x="20" y="16" width="205" height="150" rx="6" fill="rgba(122,140,92,0.12)" stroke="#9aa184"/>
+        <text x="122" y="42" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5737">原因一</text>
+        <text x="122" y="66" text-anchor="middle" font-size="12" fill="#333">東西跑上來，刺激喉嚨</text>
+        <rect x="34" y="82" width="177" height="26" rx="4" fill="none" stroke="#a88a1e" stroke-width="1.6" stroke-dasharray="5 3"/>
+        <text x="122" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#7a6414">胃酸</text>
+        <text x="122" y="128" text-anchor="middle" font-size="12" fill="#333">消化酵素</text>
+        <text x="122" y="152" text-anchor="middle" font-size="12" fill="#333">膽汁</text>
+        <rect x="247" y="16" width="205" height="150" rx="6" fill="rgba(122,140,92,0.12)" stroke="#9aa184"/>
+        <text x="350" y="42" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5737">原因二</text>
+        <text x="350" y="66" text-anchor="middle" font-size="12" fill="#333">東西沒上到喉嚨</text>
+        <text x="350" y="90" text-anchor="middle" font-size="12" fill="#333">但食道下段被刺激</text>
+        <text x="350" y="118" text-anchor="middle" font-size="12" fill="#333">神經讓你想咳</text>
+        <text x="350" y="142" text-anchor="middle" font-size="12" fill="#333">讓你想清喉嚨</text>
+        <rect x="474" y="16" width="205" height="150" rx="6" fill="rgba(122,140,92,0.12)" stroke="#9aa184"/>
+        <text x="577" y="42" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5737">原因三</text>
+        <text x="577" y="66" text-anchor="middle" font-size="12" fill="#333">喉嚨本身太敏感</text>
+        <text x="577" y="94" text-anchor="middle" font-size="12" fill="#333">有些人根本沒有逆流</text>
+        <text x="577" y="122" text-anchor="middle" font-size="12" fill="#333">壓力與長期緊繃</text>
+        <text x="577" y="146" text-anchor="middle" font-size="12" fill="#333">也會讓它更敏感</text>
+        <path d="M122 166 L122 198 L577 198 L577 166" stroke="#9aa184" stroke-width="2" fill="none"/>
+        <path d="M350 166 L350 198 M350 198 L350 222" stroke="#9aa184" stroke-width="2"/>
+        <polygon points="350,230 345,220 355,220" fill="#9aa184"/>
+        <rect x="215" y="234" width="270" height="38" rx="6" fill="rgba(200,168,48,0.16)" stroke="#a88a1e"/>
+        <text x="350" y="259" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4a5737">喉嚨一直不舒服</text>
+        <text x="350" y="300" text-anchor="middle" font-size="12" fill="#a88a1e">胃藥只減少虛線框裡的「胃酸」，另外兩個原因它管不到</text>
+      </svg>
+      <div class="chart-note">原因二的神經反射也可能被胃酸引起，所以胃藥會有一點幫助，只是幫不完。原因三則可能完全跟胃酸無關。</div>
+    </div>
+
+    <p>第一個原因是東西真的跑上來。但跑上來的不只有胃酸，還有消化酵素和膽汁，胃藥管不到這兩樣。</p>
+    <p>第二個原因是神經反射。東西沒有上到喉嚨，只停在食道下段，神經就會讓你想咳、想清喉嚨。</p>
+    <p>這一條確實也可能是胃酸引起的，所以胃藥會有幫助。但不是酸的逆流、甚至食道被撐開，同樣會觸發這條反射，所以胃藥幫不完。</p>
+    <p>第三個原因是喉嚨本身太敏感。這類人做完所有檢查都正常，問題在喉嚨的神經把正常訊號放大了。</p>
+    <p>這一種對胃藥通常完全沒反應。壓力大、長期緊繃的人比較容易這樣，而且越在意喉嚨、越頻繁去感覺它，它就越敏感。</p>
+    <p>如果你也是吃胃藥一直沒好的那一個，可以直接跟醫師討論「會不會是喉嚨太敏感」。</p>
+
+    <h2 id="sec-4">耳鼻喉科門診會先做什麼：先把不是逆流的原因排掉</h2>
+
+    <div class="highlight-box">
+      <span class="highlight-icon">💡</span>
+      <span class="highlight-text">喉嚨不舒服，耳鼻喉科不會一開始就開胃藥。順序是先排除，再評估，最後才決定用什麼藥。</span>
+    </div>
+
+    <p>第一步是照喉鏡，把不是逆流的原因先清掉。</p>
+    <p>鼻涕倒流、過敏性鼻炎、鼻竇炎加起來比胃酸還常見，症狀幾乎一模一樣：喉嚨有痰、一直想清、早上最嚴重。</p>
+    <p>還有空氣太乾、粉塵、二手菸造成的刺激，講話講太多，以及某些藥物本身就會讓喉嚨乾癢。</p>
+    <p>這些都不是胃酸，吃胃藥當然不會好。但只要找對了，處理起來常常比逆流還快。</p>
+    <p>喉鏡還有一個更重要的任務：先確認不是腫瘤或聲帶本身的病變。這一步不能跳過。</p>
+    <p>排除完了，醫師才會評估你有多像胃酸造成的。國外有一張計分表就是為這件事開發的。</p>
+
+    <div class="data-table-box">
+      <div class="data-table-cap">表一｜醫師用來估「有多像胃酸」的計分表</div>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <colgroup><col style="width:44%"><col style="width:20%"><col style="width:36%"></colgroup>
+          <thead>
+            <tr><th>醫師會問或看的</th><th>加幾分</th><th>怎麼解讀</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="rowhead">一直咳</td><td>＋1.5</td><td>咳嗽跟逆流的關聯比喉嚨卡強</td></tr>
+            <tr><td class="rowhead">酸水往上湧</td><td>＋1.5</td><td>第一題問的就是這個</td></tr>
+            <tr><td class="rowhead">體重過重</td><td>＋1.5 到 ＋2.0</td><td>越重加越多，因為肚子的壓力更大</td></tr>
+            <tr><td class="rowhead">男性</td><td>＋1.5</td><td>統計上男性比例較高，不是你能改的</td></tr>
+            <tr><td class="rowhead">胃鏡看到橫膈膜裂孔疝氣</td><td>＋2.5</td><td>分數最重的一項，但要照過胃鏡才知道</td></tr>
+            <tr class="row-emphasis"><td class="rowhead">喉嚨像卡了一顆東西</td><td>－1.0</td><td>唯一的扣分項。這一項出現，反而讓胃酸的機會變低</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="data-table-note">總分 5.0 以上屬於高可能，2.5 以下屬於低可能，中間那段就是灰色地帶。注意胃鏡那一列：沒照過胃鏡的人拿不到那 2.5 分，所以分數偏低不等於「一定不是逆流」，只代表不該就這樣長期吃胃藥。這張表不是給你自己算完下結論用的，是讓你知道醫師問那些問題的時候在想什麼。</div>
+    </div>
+
+    <p>比較理想的作法是先做二十四小時逆流檢測再決定用藥，但台灣能做的地方不多，排起來也慢。</p>
+    <p>所以多數人走的是另一條路：先試藥，設一個期限，時間到看有沒有改善，再決定要不要進一步檢查。</p>
+    <p>如果試藥沒效，或者紅框裡那幾項有任何一項，那就該安排胃鏡了。</p>
+
+    <h2 id="sec-5">藥怎麼選、怎麼吃：胃藥、蓋一層膠的藥，還有不是胃藥的那一種</h2>
+
+    <p>你剛吃完飯的時候，胃裡大部分是食物，酸度其實被稀釋了。但胃還是一直在分泌新的胃酸，這些新的酸會<strong>浮在食物上面</strong>，在胃的最上層形成薄薄一包強酸。</p>
+    <p>所以才會有那種奇怪的經驗：明明剛吃飽，喉嚨反而最卡。</p>
+
+    <div class="highlight-box">
+      <span class="highlight-icon">💡</span>
+      <span class="highlight-text">海藻酸鈉是一種吃下去會在胃裡變成膠、浮在最上面的藥，像蓋子一樣壓住飯後浮在上層的那一包酸。它跟胃藥不是強弱之分，是打不同的目標。</span>
+    </div>
+
+    <p>有研究把這種藥做上顯影標記，直接拍到這層膠確實跑到那包酸的位置。</p>
+    <p>常見的三類選擇可以這樣理解。</p>
+    <p><strong>強效胃藥（PPI）</strong>讓胃少分泌酸，要在<strong>飯前</strong>吃。對有火燒心的人最有用。</p>
+    <p><strong>海藻酸鈉</strong>在胃裡蓋一層膠，要在<strong>飯後</strong>吃。兩種剛好相反，很多人會搞混。</p>
+    <p><strong>不是胃藥的那一種</strong>，指的是給喉嚨太敏感的人用的：語言治療，加上低劑量、用來降低神經敏感度的藥。</p>
+    <p>歐洲指引有一句值得記住：強效胃藥主要留給有火燒心的人。只有喉嚨症狀的人，可以先從海藻酸鈉和生活調整開始。</p>
+
+    <div class="highlight-box">
+      <span class="highlight-icon">💡</span>
+      <span class="highlight-text">海藻酸鈉飯後吃。如果你是晚上或躺下才不舒服，睡前再補一次。</span>
+    </div>
+
+    <p>最後一件最重要的事：<strong>藥要設期限</strong>。</p>
+    <p>歐洲指引寫的療程是兩到三個月，症狀改善後慢慢減量。如果吃到兩三個月還是沒好，該做的是回診重新檢討，不是加量繼續吃。</p>
+    <p>反過來說，「吃胃藥沒好」也不一定代表沒有逆流。門診有人是三個原因同時都有，三樣一起來才會好。</p>
+    <h2 id="sec-6">這七件事今天就能開始，不用等回診</h2>
+
+    <p>前面講的都要靠醫師。這一段不用。</p>
+    <p>歐洲 2026 年的治療指引把飲食調整與減壓放在藥物的同一層，不是「順便提一下」的附加建議。</p>
+    <p>不管你是哪一條路、吃不吃藥，下面這些都該做。</p>
+
+    <div class="data-table-box">
+      <div class="data-table-cap">表二｜今天就能開始的七件事</div>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <colgroup><col style="width:26%"><col style="width:40%"><col style="width:34%"></colgroup>
+          <thead>
+            <tr><th>做什麼</th><th>怎麼做</th><th>為什麼有用</th></tr>
+          </thead>
+          <tbody>
+            <tr class="row-emphasis"><td class="rowhead">睡前兩到三小時不吃東西</td><td>晚餐和宵夜往前挪，睡前只喝水</td><td>躺下時胃裡還有東西，是最容易逆流的時候</td></tr>
+            <tr><td class="rowhead">床頭整個墊高</td><td>床腳下墊磚塊，或用楔形墊，墊高 15 到 20 公分。多疊一顆枕頭沒有用</td><td>只墊頭會把腰折起來，反而把胃往上擠</td></tr>
+            <tr><td class="rowhead">飯後別馬上躺或彎腰</td><td>吃完撐住兩到三小時，別躺平、別彎腰搬東西</td><td>飯後那一兩小時逆流最密集</td></tr>
+            <tr><td class="rowhead">體重過重的話減一點</td><td>不必減到標準體重，先減幾公斤就看得出差別</td><td>肚子的壓力是把胃內容物往上推的力量</td></tr>
+            <tr><td class="rowhead">戒菸</td><td>這一項沒有折衷空間，要戒掉</td><td>菸會讓賁門變鬆、唾液變少，唾液本來能幫忙中和酸</td></tr>
+            <tr><td class="rowhead">只避開真的會害你發作的食物</td><td>酒、咖啡、濃茶、油炸、辛辣，先記錄哪幾樣會讓你不舒服，只戒那幾樣</td><td>整張清單全戒很難撐住，指引也不建議每個人都戒同一份名單</td></tr>
+            <tr><td class="rowhead">忍住不要清喉嚨</td><td>改成小口喝水、慢慢吞一下。想清的時候先等十秒</td><td>清喉嚨會磨到聲帶，越清越想清，這是惡性循環</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="data-table-note">前六項參考美國消化病學會 2022 年胃食道逆流指引的生活型態建議。最後一項是喉嚨症狀特有的，語言治療要處理的就是這個循環。這些做法不會立刻見效，通常要兩到四週才看得出來。</div>
+    </div>
+
+    <p>如果你只能挑一件開始做，挑第一項。躺下去的時候胃裡是空的還是滿的，差很多。</p>
+
+  </div>
+
+  <div class="conclusion-box" id="sec-concl">
+    <h2>結論：如果你是那個吃胃藥一直沒好的人</h2>
+    <ul>
+      <li>先問自己有沒有胸口灼熱、酸水往上湧。沒有的話，胃酸不太可能是主因，別自己一直吃胃藥</li>
+      <li>紅框裡那五項有任何一項，這週就去看醫生。那幾項不是靠吃藥觀察能解決的</li>
+      <li>喉嚨有痰、早上最嚴重，先讓耳鼻喉科看一次鼻子。鼻涕倒流跟逆流的症狀幾乎一樣</li>
+      <li>最後那張表的七件事今天就開始，兩到四週才看得出效果，不要做三天就放棄</li>
+      <li>胃藥飯前吃，海藻酸鈉飯後吃。兩個時機剛好相反，吃錯等於白吃</li>
+      <li>吃藥設一個兩到三個月的期限。時間到了回診看效果，不要一直續下去</li>
+      <li>吃胃藥一直沒好，下次回診直接問醫師：「會不會是我喉嚨太敏感，不是胃酸？」這一句就夠了</li>
+      <li>清喉嚨越清越想清。改成小口喝水，這件事不用花錢也不用等回診</li>
+    </ul>
+    <p class="conclusion-cta">喉嚨卡了幾個月又吃藥沒好，不代表你要吃更強的藥，比較可能是方向要換。把這篇的第一個問題問完，再回診跟醫師討論，比自己換胃藥有用。</p>
+  </div>
+
+  <div class="faq-section" id="sec-faq">
+    <h2>常見問題</h2>
+    <div class="faq-item">
+      <div class="faq-q">我胃藥吃一個月了，喉嚨還是卡，要繼續吃嗎？</div>
+      <div class="faq-a">先不要自己加量。一個月還不到重新評估的時間點，但可以先確認兩件事：你有沒有火燒心、酸水往上湧，還有藥的時機吃對了沒有（強效胃藥要飯前、海藻酸鈉要飯後）。<br>如果都沒問題，吃到兩到三個月還是沒改善，回診請醫師重新想方向。研究顯示，在沒有先分辨過的人身上，繼續吃下去的效果跟吃安慰劑差不多。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">喉嚨一直卡卡的，會不會是腫瘤？</div>
+      <div class="faq-a">單純覺得喉嚨有東西、吞口水的時候比較明顯、吃東西反而順，這種多半是喉球感，不是腫瘤。<br>真正要擔心的是紅框那幾項：吃東西真的卡住下不去、體重一直掉、聲音沙啞超過三週、脖子摸到腫塊。有這些就不要用吃藥觀察，直接安排檢查。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">可以自己去藥局買胃藥吃嗎？</div>
+      <div class="faq-a">短期買來緩解不舒服沒有大問題，但有兩個前提。<br>第一，別把它當成長期方案。一直吃卻沒好，代表方向可能不對，要讓醫師看。<br>第二，制酸劑裡有含鋁、含鎂的，腎功能不好或在洗腎的人不適合自己買，一定要先問。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">一直清喉嚨真的會讓它更糟嗎？</div>
+      <div class="faq-a">會。清喉嚨的動作會讓兩片聲帶用力撞在一起，造成輕微的刺激和腫脹，然後你又更想清，變成循環。<br>想清的時候先等十秒，改成小口喝水或輕輕吞一下。這件事看起來很小，但對喉嚨太敏感的那一群人，效果常常比藥明顯。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">醫師幫我照了喉鏡，說喉嚨有點紅腫，這樣就是胃酸造成的嗎？</div>
+      <div class="faq-a">不能這樣直接下結論。喉鏡看到的紅腫，抽菸、講話講太多、過敏、鼻涕倒流，甚至有些沒症狀的人也會有。<br>2026 年美國和歐洲兩份最新的專家共識都明講：喉鏡所見本身不能診斷咽喉逆流。喉鏡真正重要的用處，是先排除腫瘤、聲帶病變這些不是逆流的原因。</div>
+    </div>
+  </div>
+
+  <div class="related-box">
+    <h3>延伸閱讀</h3>
+    <ul class="related-list">
+      <li><a href="pediatric-sore-throat-differential-guide.html">喉嚨有白點就是細菌感染嗎？孩子發燒喉嚨痛，四種常見原因裡只有一種需要抗生素</a></li>
+      <li><a href="cough-hypersensitivity-syndrome-guide.html">咳個不停，喉嚨總是癢？可能不是發炎，而是「咳嗽超敏感症候群」</a></li>
+      <li><a href="allergic-rhinitis-daily-care.html">打噴嚏、鼻塞總是好不了？過敏性鼻炎全指南：從精準檢查、分級治療到防範併發症</a></li>
+      <li><a href="helicobacter-pylori-diagnosis-treatment-guide.html">胃痛、胃脹氣總是好不了？幽門螺旋桿菌的傳染途徑、檢查方式與治療完整指南</a></li>
+    </ul>
+  </div>
+
+  <!-- 文末作者欄：每篇都放，內容固定不用改 -->
+  <div class="author-box">
+    <img class="author-photo" src="images/dr-chan-author.jpg" alt="詹士奇醫師">
+    <div>
+      <div class="author-label">本文作者</div>
+      <div class="author-name">詹士奇醫師</div>
+      <div class="author-role">耳鼻喉暨頭頸外科專科醫師<br>日和聯合診所院長</div>
+      <a class="author-link" href="../clinic-website/index.html#doctors">查看完整學經歷 →</a>
+    </div>
+  </div>
+
+  <div class="sources">
+    <div class="sources-label">參考文獻</div>
+    <ol class="ref-list">
+      <li>Yadlapati R, Weissbrod P, Walsh E, et al. <a href="https://doi.org/10.14309/ajg.0000000000003482" target="_blank" rel="noopener">The San Diego Consensus for Laryngopharyngeal Symptoms and Laryngopharyngeal Reflux Disease.</a> Am J Gastroenterol. 2026;121(2):322–336.（28 位跨科專家共識；五項核心咽喉症狀與每週至少兩次、持續至少八週的門檻、有症狀不等於有逆流、喉鏡所見單獨不能診斷、喉部過度敏感可用行為治療與神經調節劑處理，均出自本文）
+        <span class="ref-doi">DOI：10.14309/ajg.0000000000003482</span></li>
+      <li>Lechien JR, Chiesa-Estomba CM, Hans S, et al. <a href="https://doi.org/10.1007/s00405-024-09181-z" target="_blank" rel="noopener">European clinical practice guideline: managing and treating laryngopharyngeal reflux disease.</a> Eur Arch Otorhinolaryngol. 2026;283(1):629–641.（23 位歐洲專家共識；飲食與減壓和藥物同層、海藻酸鈉可作第一線、飯後給藥並視夜間症狀加睡前、療程至少兩個月、症狀緩解後逐步減量）
+        <span class="ref-doi">DOI：10.1007/s00405-024-09181-z</span></li>
+      <li>Wilson JA, Stocken DD, Watson GC, et al. <a href="https://doi.org/10.3310/hta25030" target="_blank" rel="noopener">Lansoprazole for persistent throat symptoms in secondary care: the TOPPITS RCT.</a> Health Technol Assess. 2021;25(3):1–118.（英國八家醫院、346 人、吃四個月強效胃藥對安慰劑；兩組症狀改善幅度相同，吃藥組還略差，差距未達統計顯著）
+        <span class="ref-doi">DOI：10.3310/hta25030</span></li>
+      <li>Katz PO, Dunbar KB, Schnoll-Sussman FH, Greer KB, Yadlapati R, Spechler SJ. <a href="https://doi.org/10.14309/ajg.0000000000001538" target="_blank" rel="noopener">ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease.</a> Am J Gastroenterol. 2022;117(1):27–56.（表一前五項的依據：體重過重者減重、睡前兩到三小時不進食、戒菸、床頭墊高用於夜間症狀、只避開真正會誘發症狀的食物）
+        <span class="ref-doi">DOI：10.14309/ajg.0000000000001538</span></li>
+      <li>Krause AJ, Kaizer AM, Carlson DA, et al. <a href="https://doi.org/10.1016/j.cgh.2024.01.021" target="_blank" rel="noopener">Validated Clinical Score to Predict Gastroesophageal Reflux in Patients With Chronic Laryngeal Symptoms: COuGH RefluX.</a> Clin Gastroenterol Hepatol. 2024;22(6):1200–1209.e1.（856 人開發與驗證的計分表；喉球感在表中為扣分項目，出現時反而指向較低的逆流機率）
+        <span class="ref-doi">DOI：10.1016/j.cgh.2024.01.021</span></li>
+      <li>Kao SS, Chen WC, Hsu PI, et al. <a href="https://doi.org/10.1155/2013/480325" target="_blank" rel="noopener">The Frequencies of Gastroesophageal and Extragastroesophageal Symptoms in Patients with Mild Erosive Esophagitis, Severe Erosive Esophagitis, and Barrett's Esophagus in Taiwan.</a> Gastroenterol Res Pract. 2013;2013:480325.（台灣兩中心、內視鏡確診的有症狀病人；輕度逆流性食道炎 534 人中，喉球感 50.5%、清喉嚨 41.8%）
+        <span class="ref-doi">DOI：10.1155/2013/480325</span></li>
+      <li>Fletcher J, Wirz A, Young J, Vallance R, McColl KE. <a href="https://doi.org/10.1053/gast.2001.27997" target="_blank" rel="noopener">Unbuffered highly acidic gastric juice exists at the gastroesophageal junction after a meal.</a> Gastroenterology. 2001;121(4):775–783.（飯後那一包未被食物稀釋的強酸，最早的描述）
+        <span class="ref-doi">DOI：10.1053/gast.2001.27997</span></li>
+      <li>Rohof WO, Bennink RJ, Smout AJ, Thomas E, Boeckxstaens GE. <a href="https://doi.org/10.1016/j.cgh.2013.04.046" target="_blank" rel="noopener">An alginate-antacid formulation localizes to the acid pocket to reduce acid reflux in patients with gastroesophageal reflux disease.</a> Clin Gastroenterol Hepatol. 2013;11(12):1585–1591.（16 人隨機、放射標記影像；膠狀層確實定位在那包酸的位置，酸逆流次數由 15 次降到 3.5 次）
+        <span class="ref-doi">DOI：10.1016/j.cgh.2013.04.046</span></li>
+      <li>Lechien JR, Johnston N, Savarino E, et al. <a href="https://doi.org/10.1002/ohn.70413" target="_blank" rel="noopener">Evaluation and Management of Laryngopharyngeal Reflux Disease: An Updated State of the Art Review.</a> Otolaryngol Head Neck Surg. 2026 Aug 26. Online ahead of print.（基層端的處置流程：先排除環境刺激、過敏、鼻炎、鼻竇炎與藥物性喉炎，無法做逆流檢測時可先行試藥，治療無效或出現警示症狀才安排胃鏡）
+        <span class="ref-doi">DOI：10.1002/ohn.70413</span></li>
+      <li>余振煥醫師。<em>Clinical Application of Alginate in the Management of Laryngopharyngeal Reflux Disease</em>。台灣耳鼻喉頭頸外科醫學會演講，2026-12-09。（文中兩則門診案例，以及「約七成測不到明顯逆流」的遠東紀念醫院院內統計；該院內統計為未發表的初步分析）</li>
+    </ol>
+
+  </div>
+</div>
+
+<footer>
+  <div class="foot-grid">
+    <div class="foot-col">
+      <div class="foot-brand">日和聯合診所</div>
+      <div class="foot-rule"></div>
+      耳鼻喉科・中醫科<br>
+      台南市鹽水區中正路 45 號<br>
+      06-6520182
+    </div>
+    <div class="foot-col">
+      <h4>網站內容</h4>
+      <a href="../clinic-website/index.html#doctors">醫師介紹</a>
+      <a href="../clinic-website/index.html#services">服務項目</a>
+      <a href="../clinic-website/index.html#hours">門診時間</a>
+      <a href="../clinic-website/index.html#contact">聯絡我們</a>
+    </div>
+    <div class="foot-col">
+      <h4>醫學筆記</h4>
+      <a href="../medical-notes.html#ear">耳科</a>
+      <a href="../medical-notes.html#nose">鼻科</a>
+      <a href="../medical-notes.html#throat">喉科</a>
+      <a href="../medical-notes.html#head-neck">頭頸</a>
+      <a href="../medical-notes.html#chronic">慢性病</a>
+      <a href="../medical-notes.html#pediatric">小兒常見疾病</a>
+    </div>
+    <div class="foot-col">
+      <h4>外部連結</h4>
+      <a href="https://lin.ee/ubEEzZv" target="_blank" rel="noopener">LINE 耳鼻喉科</a>
+      <a href="https://lin.ee/t6T6SqJ" target="_blank" rel="noopener">LINE 中醫</a>
+      <a href="https://www.facebook.com/profile.php?id=61584338163667" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/dr.jk347/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    本站衛教資訊不能取代醫師面對面的診斷與治療。文章內容依發表當下的文獻整理，醫學建議可能隨新證據更新。<br>
+    © 2026 日和聯合診所
+  </div>
+</footer>
+
+
+<div class="social-rail">
+  <a class="sr-btn sr-line" href="https://lin.ee/ubEEzZv" target="_blank" rel="noopener" aria-label="加入 LINE 好友（耳鼻喉科）" title="加入 LINE 好友（耳鼻喉科）">
+    <svg viewBox="0 0 24 24" fill="#fff" fill-rule="evenodd" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+  </a>
+  <a class="sr-btn sr-fb" href="https://www.facebook.com/profile.php?id=61584338163667" target="_blank" rel="noopener" aria-label="Facebook 粉絲專頁" title="Facebook 粉絲專頁">
+    <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M15.12 5.32H17V2.14A26.11 26.11 0 0 0 14.26 2C11.54 2 9.68 3.66 9.68 6.7v2.62H6.61v3.56h3.07V22h3.68v-9.12h3.06l.46-3.56h-3.52V7.05c0-1.05.28-1.73 1.76-1.73Z"/></svg>
+  </a>
+  <a class="sr-btn sr-ig" href="https://www.instagram.com/dr.jk347/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+    <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.13 1.38C1.35 2.68.94 3.35.63 4.14.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13.67.67 1.34 1.08 2.13 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.31 1.46-.72 2.13-1.38.67-.67 1.08-1.34 1.38-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.31-.79-.72-1.46-1.38-2.13C21.32 1.35 20.65.94 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0z"/><path d="M12 5.84A6.16 6.16 0 1 0 12 18.16 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8z"/><circle cx="18.41" cy="5.59" r="1.44"/></svg>
+  </a>
+  <button class="sr-btn sr-top" id="srTop" aria-label="回到頂部" title="回到頂部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>
+  </button>
+</div>
+
+<script>
+(function(){
+  var t=document.getElementById('srTop'); if(!t) return;
+  function upd(){ (window.pageYOffset||document.documentElement.scrollTop) > window.innerHeight ? t.classList.add('show') : t.classList.remove('show'); }
+  window.addEventListener('scroll', upd, {passive:true});
+  t.addEventListener('click', function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+  upd();
+})();
+</script>
+
+<script>
+(function () {
+  var navToggle = document.getElementById('navToggle');
+  var navMobilePanel = document.getElementById('navMobilePanel');
+  if (!navToggle || !navMobilePanel) return;
+  navToggle.addEventListener('click', function () {
+    navMobilePanel.classList.toggle('open');
+  });
+  navMobilePanel.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () { navMobilePanel.classList.remove('open'); });
+  });
+})();
+</script>
+
+</body>
+</html>
