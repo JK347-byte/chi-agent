@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>高劑量 Amoxicillin/Clavulanate 磨粉處方計算機｜日和聯合診所</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+    background: #f0f4f8;
+    color: #2d3748;
+    min-height: 100vh;
+  }
+
+  header {
+    background: linear-gradient(135deg, #1a365d, #2b6cb0);
+    color: white;
+    text-align: center;
+    padding: 28px 24px 24px;
+  }
+  header .clinic { font-size: 11px; letter-spacing: 3px; opacity: 0.75; margin-bottom: 8px; }
+  header h1 { font-size: 19px; font-weight: 700; line-height: 1.4; }
+  header .sub { font-size: 12px; opacity: 0.8; margin-top: 6px; letter-spacing: 1px; }
+
+  .container { max-width: 720px; margin: 0 auto; padding: 20px 16px 60px; }
+
+  .input-card {
+    background: white;
+    border-radius: 18px;
+    padding: 20px 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+    margin-bottom: 16px;
+  }
+  .field {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .field label {
+    width: 70px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #4a5568;
+    flex-shrink: 0;
+  }
+  .field input {
+    flex: 1;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #1a365d;
+    outline: none;
+    transition: border-color 0.2s;
+    -webkit-appearance: none;
+  }
+  .field input:focus { border-color: #4299e1; }
+  .field .unit {
+    font-size: 13px;
+    color: #a0aec0;
+    width: 30px;
+    flex-shrink: 0;
+  }
+
+  .table-wrap {
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+    overflow-x: auto;
+    margin-bottom: 14px;
+  }
+  table { border-collapse: collapse; width: 100%; min-width: 560px; }
+  thead th {
+    background: #1a365d;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 12px 10px;
+    text-align: left;
+    white-space: nowrap;
+  }
+  tbody td {
+    padding: 14px 10px;
+    font-size: 13px;
+    border-bottom: 1px solid #edf2f7;
+    vertical-align: top;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  .combo-name { font-weight: 800; color: #1a365d; font-size: 14px; white-space: nowrap; }
+  .combo-sub { font-size: 11px; color: #a0aec0; margin-top: 2px; }
+  .drug-line { margin-bottom: 4px; }
+  .drug-line:last-child { margin-bottom: 0; }
+  .drug-line .nm { color: #4a5568; }
+  .drug-line .amt { font-weight: 800; color: #1a365d; }
+  .drug-line .mg { font-size: 11px; color: #a0aec0; font-weight: 600; }
+  .check-line { margin-bottom: 4px; font-size: 12px; }
+  .check-line .val { font-weight: 800; }
+  .ok-val { color: #276749; }
+  .warn-val { color: #9b2c2c; }
+  .note-inline {
+    margin-top: 6px;
+    font-size: 11px;
+    line-height: 1.6;
+    color: #975a16;
+    background: #fffaf0;
+    border-left: 3px solid #ecc94b;
+    padding: 6px 8px;
+    border-radius: 4px;
+  }
+
+  footer {
+    text-align: center;
+    font-size: 11px;
+    color: #a0aec0;
+    margin-top: 20px;
+    line-height: 2;
+    padding: 0 10px;
+  }
+  footer .formula-note {
+    text-align: left;
+    background: white;
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin-bottom: 18px;
+    font-size: 12px;
+    line-height: 1.8;
+    color: #4a5568;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  }
+  footer .formula-note strong { color: #1a365d; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="clinic">日 和 聯 合 診 所</div>
+  <h1>高劑量 Amoxicillin / Clavulanate 磨粉處方計算機</h1>
+  <div class="sub">Amoxicillin 90 mg/kg/day・Clavulanate ≤ 10 mg/kg/day・TID × 3天</div>
+</header>
+
+<div class="container">
+
+  <div class="input-card">
+    <div class="field">
+      <label>體重</label>
+      <input type="number" id="weight" placeholder="例如 15" inputmode="decimal" step="0.1" oninput="calculate()">
+      <span class="unit">kg</span>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>組合</th>
+          <th>每次劑量（TID，一天3次）</th>
+          <th>3天總量（磨粉用）</th>
+          <th>實際達到</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <div class="combo-name">① Curam 625 + Amox 500</div>
+            <div class="combo-sub">500+125mg（4:1）＋單方 Amox 500mg</div>
+          </td>
+          <td>
+            <div class="drug-line"><span class="nm">Curam625</span> <span class="amt" id="c1-curam-dose">—</span> <span class="mg" id="c1-curam-dose-mg"></span></div>
+            <div class="drug-line"><span class="nm">Amox500</span> <span class="amt" id="c1-amox-dose">—</span> <span class="mg" id="c1-amox-dose-mg"></span></div>
+          </td>
+          <td>
+            <div class="drug-line"><span class="nm">Curam625</span> <span class="amt" id="c1-curam-3d">—</span> <span class="mg" id="c1-curam-3d-mg"></span></div>
+            <div class="drug-line"><span class="nm">Amox500</span> <span class="amt" id="c1-amox-3d">—</span> <span class="mg" id="c1-amox-3d-mg"></span></div>
+          </td>
+          <td>
+            <div class="check-line">Amox <span class="val" id="c1-amox-check">—</span></div>
+            <div class="check-line">Clav <span class="val" id="c1-clav-check">—</span></div>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <div class="combo-name">② Curam 1000 + Amox 500</div>
+            <div class="combo-sub">875+125mg（7:1）＋單方 Amox 500mg</div>
+          </td>
+          <td>
+            <div class="drug-line"><span class="nm">Curam1000</span> <span class="amt" id="c2-curam-dose">—</span> <span class="mg" id="c2-curam-dose-mg"></span></div>
+            <div class="drug-line"><span class="nm">Amox500</span> <span class="amt" id="c2-amox-dose">—</span> <span class="mg" id="c2-amox-dose-mg"></span></div>
+          </td>
+          <td>
+            <div class="drug-line"><span class="nm">Curam1000</span> <span class="amt" id="c2-curam-3d">—</span> <span class="mg" id="c2-curam-3d-mg"></span></div>
+            <div class="drug-line"><span class="nm">Amox500</span> <span class="amt" id="c2-amox-3d">—</span> <span class="mg" id="c2-amox-3d-mg"></span></div>
+          </td>
+          <td>
+            <div class="check-line">Amox <span class="val" id="c2-amox-check">—</span></div>
+            <div class="check-line">Clav <span class="val" id="c2-clav-check">—</span></div>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <div class="combo-name">③ Curam 1000 單獨</div>
+            <div class="combo-sub">875+125mg（7:1），不補 Amox</div>
+          </td>
+          <td>
+            <div class="drug-line"><span class="nm">Curam1000</span> <span class="amt" id="c3-curam-dose">—</span> <span class="mg" id="c3-curam-dose-mg"></span></div>
+          </td>
+          <td>
+            <div class="drug-line"><span class="nm">Curam1000</span> <span class="amt" id="c3-curam-3d">—</span> <span class="mg" id="c3-curam-3d-mg"></span></div>
+          </td>
+          <td>
+            <div class="check-line">Amox <span class="val" id="c3-amox-check">—</span></div>
+            <div class="check-line">Clav <span class="val" id="c3-clav-check">—</span></div>
+            <div class="note-inline">僅達約70mg/kg/day（介於標準與高劑量之間），未達90高劑量目標</div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <footer>
+    <div class="formula-note">
+      <strong>計算邏輯</strong>｜組合①②的 3 天總量 Curam 顆數，皆以「3天 Clavulanate 上限」取整數封頂：3天 Curam 顆數 = floor((10 × 體重 × 3) ÷ 125)，絕不超過 10mg/kg/day。再用整數顆的單方 Amoxicillin 500mg，四捨五入補到最接近「90mg/kg/day（每日總量封頂4000mg）×3天」的 Amoxicillin 總量——因此 Curam 與 Amoxicillin 顆數不強求相等，且實際達到的 mg/kg/day 會在表格中列出核對。每次劑量（TID）＝3天總量 ÷ 9（3天×每天3次），供磨粉複方調劑秤重分裝使用。組合③維持連續精算（未套用整數顆限制），不補充單方 Amoxicillin，故僅能達到約 70mg/kg/day。
+    </div>
+    日和聯合診所｜詹士奇醫師<br>
+    本工具僅供院內醫護參考，實際處方以醫師臨床判斷為準
+  </footer>
+</div>
+
+<script>
+  function fmtTab(n) {
+    return n.toFixed(2) + ' 顆';
+  }
+  function fmtMg(n) {
+    return '(' + Math.round(n) + 'mg)';
+  }
+  function setDrug(prefix, tabN, mgN) {
+    document.getElementById(prefix).textContent = fmtTab(tabN);
+    document.getElementById(prefix + '-mg').textContent = fmtMg(mgN);
+  }
+  function setDrugInt(prefix, tabN, mgN) {
+    document.getElementById(prefix).textContent = tabN + ' 顆';
+    document.getElementById(prefix + '-mg').textContent = fmtMg(mgN);
+  }
+
+  function calculate() {
+    const w = parseFloat(document.getElementById('weight').value);
+    if (!w || w <= 0) {
+      ['c1','c2','c3'].forEach(p => {
+        document.getElementById(p+'-amox-check') && (document.getElementById(p+'-amox-check').textContent = '—');
+        document.getElementById(p+'-clav-check') && (document.getElementById(p+'-clav-check').textContent = '—');
+      });
+      return;
+    }
+
+    const AMOX_MAX_DAILY = 4000;    // FDA核准絕對上限（Augmentin XR高劑量鼻竇炎方案，涵蓋≥40kg兒童），體重估算值與此取較小值
+    const amoxTargetDaily = Math.min(90 * w, AMOX_MAX_DAILY);
+    const targetAmox3d = amoxTargetDaily * 3;
+    const clavCap3d = 30 * w;       // 10 mg/kg/day × 3 days（不另設絕對上限）
+
+    // ①② 共用：3天 Curam 總顆數採整數，且以 clavulanate 上限「封頂」(floor)，絕不超過 10mg/kg/day
+    const nCuram3d = Math.floor(clavCap3d / 125);
+
+    // ① Curam 625mg (Amox500+Clav125) + Amoxicillin 500mg －－ 3天總量皆為整數顆
+    const c1AmoxFromCuram3d = nCuram3d * 500;
+    const c1NAmox3d = Math.max(0, Math.round((targetAmox3d - c1AmoxFromCuram3d) / 500));
+    const c1AchievedAmox3d = c1AmoxFromCuram3d + c1NAmox3d * 500;
+    const c1AchievedClav3d = nCuram3d * 125;
+
+    setDrugInt('c1-curam-3d', nCuram3d, nCuram3d*625);
+    setDrugInt('c1-amox-3d', c1NAmox3d, c1NAmox3d*500);
+    setDrug('c1-curam-dose', nCuram3d/9, nCuram3d*625/9);
+    setDrug('c1-amox-dose', c1NAmox3d/9, c1NAmox3d*500/9);
+    renderCheck('c1', c1AchievedAmox3d / (3*w), c1AchievedClav3d / (3*w));
+
+    // ② Curam 1000mg (Amox875+Clav125) + Amoxicillin 500mg －－ 3天總量皆為整數顆
+    const c2AmoxFromCuram3d = nCuram3d * 875;
+    const c2NAmox3d = Math.max(0, Math.round((targetAmox3d - c2AmoxFromCuram3d) / 500));
+    const c2AchievedAmox3d = c2AmoxFromCuram3d + c2NAmox3d * 500;
+    const c2AchievedClav3d = nCuram3d * 125;
+
+    setDrugInt('c2-curam-3d', nCuram3d, nCuram3d*1000);
+    setDrugInt('c2-amox-3d', c2NAmox3d, c2NAmox3d*500);
+    setDrug('c2-curam-dose', nCuram3d/9, nCuram3d*1000/9);
+    setDrug('c2-amox-dose', c2NAmox3d/9, c2NAmox3d*500/9);
+    renderCheck('c2', c2AchievedAmox3d / (3*w), c2AchievedClav3d / (3*w));
+
+    // ③ Curam 1000mg 單獨（維持連續精算，未納入整數顆限制）
+    const clavCapDaily = 10 * w;
+    const nCuramDaily = clavCapDaily / 125;
+    const c3AchievedAmox = nCuramDaily * 875;
+    const c3AchievedClav = nCuramDaily * 125;
+
+    setDrug('c3-curam-dose', nCuramDaily/3, nCuramDaily*1000/3);
+    setDrug('c3-curam-3d', nCuramDaily*3, nCuramDaily*1000*3);
+    renderCheck('c3', c3AchievedAmox / w, c3AchievedClav / w, true);
+  }
+
+  function renderCheck(prefix, amoxPerKg, clavPerKg, skipAmoxWarn) {
+    const amoxEl = document.getElementById(prefix + '-amox-check');
+    const clavEl = document.getElementById(prefix + '-clav-check');
+
+    amoxEl.textContent = amoxPerKg.toFixed(1) + ' mg/kg/d';
+    amoxEl.className = 'val ' + ((!skipAmoxWarn && amoxPerKg < 89.9) ? 'warn-val' : 'ok-val');
+
+    clavEl.textContent = clavPerKg.toFixed(2) + ' mg/kg/d';
+    clavEl.className = 'val ' + (clavPerKg > 10 ? 'warn-val' : 'ok-val');
+  }
+</script>
+</body>
+</html>
